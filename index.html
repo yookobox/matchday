@@ -618,9 +618,9 @@
         <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-4 sm:py-5">
             <div class="header-ticket-shell bg-white/90 rounded-2xl border border-slate-200/90 shadow-xs transition-colors">
                 <!-- Biljett-/Pass-toppremsa -->
-                <div class="header-ticket-strip bg-gradient-to-r from-pitch-600 via-pitch-700 to-pitch-800 text-white rounded-t-[15px] px-4 sm:px-6 py-1.5 flex items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-widest">
+                <div class="header-ticket-strip bg-gradient-to-r from-pitch-600 via-pitch-700 to-pitch-800 text-white rounded-t-[15px] px-4 sm:px-6 py-2 flex items-center justify-between gap-2 text-xs font-mono uppercase tracking-widest">
                     <span class="flex items-center gap-2 truncate">
-                        <i class="fa-solid fa-ticket text-pitch-200 text-[11px]"></i>
+                        <i class="fa-solid fa-ticket text-pitch-200 text-xs sm:text-sm"></i>
                         <span>Matchday Boarding & Resepass</span>
                     </span>
                     <span class="hidden sm:inline text-pitch-100/90 shrink-0">SEASON • MATCHDAY</span>
@@ -629,46 +629,46 @@
                 <div class="p-4 sm:p-6">
                     <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                         <div class="min-w-0">
-                            <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                            <div class="flex flex-wrap items-center gap-2 mb-2">
                                 <div id="countdown-selector-wrapper" class="relative inline-block">
-                                    <button type="button" onclick="toggleCountdownDropdown(event)" class="header-pill inline-flex items-center gap-2 bg-pitch-50 hover:bg-pitch-100 text-pitch-900 border border-pitch-200/90 px-3 py-1 rounded-full text-xs font-semibold transition cursor-pointer shadow-2xs" title="Välj nedräkningsmål">
-                                        <i class="fa-solid fa-stopwatch text-pitch-600 text-[11px]"></i>
+                                    <button type="button" onclick="toggleCountdownDropdown(event)" class="header-pill inline-flex items-center gap-2 bg-pitch-50 hover:bg-pitch-100 text-pitch-900 border border-pitch-200/90 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer shadow-2xs" title="Välj nedräkningsmål">
+                                        <i class="fa-solid fa-stopwatch text-pitch-600 text-xs sm:text-sm"></i>
                                         <span id="header-countdown-badge">Planera din fotbollsresa</span>
-                                        <i class="fa-solid fa-chevron-down text-[10px] text-pitch-700/80"></i>
+                                        <i class="fa-solid fa-chevron-down text-xs text-pitch-700/80"></i>
                                     </button>
                                     <div id="countdown-dropdown" class="hidden absolute left-0 top-full mt-1.5 w-72 sm:w-80 bg-white border border-slate-200 rounded-2xl shadow-xl py-1.5 z-50 max-h-72 overflow-y-auto"></div>
                                 </div>
                             </div>
                             <div class="flex items-center gap-3">
                                 <h1 id="trip-title" class="header-title-text text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">London Derby Weekend</h1>
-                                <button onclick="openTripModal()" class="header-pill text-slate-600 hover:text-slate-900 bg-slate-50/90 hover:bg-slate-100 border border-slate-200/90 px-3 py-1.5 rounded-xl transition text-xs font-medium inline-flex items-center gap-1.5 shadow-2xs" title="Inställningar">
-                                    <i class="fa-solid fa-sliders text-pitch-600 header-brand-text"></i>
+                                <button onclick="openTripModal()" class="header-pill text-slate-600 hover:text-slate-900 bg-slate-50/90 hover:bg-slate-100 border border-slate-200/90 px-3.5 py-2 rounded-xl transition text-xs sm:text-sm font-semibold inline-flex items-center gap-2 shadow-2xs" title="Inställningar">
+                                    <i class="fa-solid fa-sliders text-pitch-600 header-brand-text text-sm"></i>
                                     <span class="hidden sm:inline">Inställningar</span>
                                 </button>
                             </div>
-                            <p id="trip-subtitle" class="header-sub-text text-slate-600 text-sm sm:text-base mt-1 flex items-center gap-2">
-                                <i class="fa-solid fa-location-dot text-pitch-600"></i>
+                            <p id="trip-subtitle" class="header-sub-text text-slate-600 text-sm sm:text-base mt-1.5 flex items-center gap-2">
+                                <i class="fa-solid fa-location-dot text-pitch-600 text-sm sm:text-base"></i>
                                 <span>London, Storbritannien • 14–17 Maj 2027</span>
                             </p>
                         </div>
 
                         <!-- Statistik / Snabböversikt i Header -->
-                        <div id="header-stats-container" class="header-ticket-divider grid grid-cols-3 sm:flex sm:flex-wrap items-stretch gap-2 sm:gap-3 pt-3 lg:pt-0 border-t border-dashed border-slate-200 lg:border-t-0">
-                            <button type="button" onclick="scrollToBudgetCard()" class="header-pill bg-slate-50/80 hover:bg-pitch-50/70 border border-slate-200/90 hover:border-pitch-300 rounded-xl px-2.5 sm:px-3.5 py-2 flex flex-col justify-center text-left shadow-2xs transition cursor-pointer active:scale-[0.98]" title="Hoppa direkt till Budget">
-                                <div class="header-stat-label text-[10px] sm:text-xs text-slate-500 truncate">Total kostnad</div>
-                                <div id="header-total-cost" class="header-stat-value text-xs sm:text-lg font-mono font-bold text-slate-900 truncate">0 kr</div>
+                        <div id="header-stats-container" class="header-ticket-divider grid grid-cols-3 sm:flex sm:flex-wrap items-stretch gap-2.5 sm:gap-3 pt-3 lg:pt-0 border-t border-dashed border-slate-200 lg:border-t-0">
+                            <button type="button" onclick="scrollToBudgetCard()" class="header-pill bg-slate-50/80 hover:bg-pitch-50/70 border border-slate-200/90 hover:border-pitch-300 rounded-xl px-3 sm:px-4 py-2.5 flex flex-col justify-center text-left shadow-2xs transition cursor-pointer active:scale-[0.98]" title="Hoppa direkt till Budget">
+                                <div class="header-stat-label text-xs text-slate-500 truncate">Total kostnad</div>
+                                <div id="header-total-cost" class="header-stat-value text-sm sm:text-lg font-mono font-bold text-slate-900 truncate">0 kr</div>
                             </button>
-                            <div class="header-pill bg-slate-50/80 border border-slate-200/90 rounded-xl px-2.5 sm:px-3.5 py-2 flex flex-col justify-center shadow-2xs">
-                                <div class="header-stat-label text-[10px] sm:text-xs text-slate-500 truncate">Matcher</div>
-                                <div id="header-match-count" class="header-stat-accent text-xs sm:text-lg font-mono font-bold text-pitch-600">0</div>
+                            <div class="header-pill bg-slate-50/80 border border-slate-200/90 rounded-xl px-3 sm:px-4 py-2.5 flex flex-col justify-center shadow-2xs">
+                                <div class="header-stat-label text-xs text-slate-500 truncate">Matcher</div>
+                                <div id="header-match-count" class="header-stat-accent text-sm sm:text-lg font-mono font-bold text-pitch-600">0</div>
                             </div>
-                            <div class="header-pill bg-slate-50/80 border border-slate-200/90 rounded-xl px-2.5 sm:px-3.5 py-2 flex flex-col justify-center shadow-2xs">
-                                <div class="header-stat-label text-[10px] sm:text-xs text-slate-500 truncate">Hotellnätter</div>
-                                <div id="header-hotel-nights" class="header-hotel-accent text-xs sm:text-lg font-mono font-bold text-indigo-600">0</div>
+                            <div class="header-pill bg-slate-50/80 border border-slate-200/90 rounded-xl px-3 sm:px-4 py-2.5 flex flex-col justify-center shadow-2xs">
+                                <div class="header-stat-label text-xs text-slate-500 truncate">Hotellnätter</div>
+                                <div id="header-hotel-nights" class="header-hotel-accent text-sm sm:text-lg font-mono font-bold text-indigo-600">0</div>
                             </div>
-                            <button id="header-add-item-btn" onclick="openItemModal()" class="hidden header-pill group bg-slate-50/80 hover:bg-pitch-50/90 text-slate-800 px-2.5 sm:px-3.5 py-2 rounded-xl border border-slate-200/90 hover:border-pitch-300 transition-all duration-200 items-center justify-center gap-1.5 sm:gap-2 active:scale-[0.98] shadow-2xs" title="Lägg till händelse">
-                                <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-pitch-100 border border-pitch-200 flex items-center justify-center shrink-0">
-                                    <i class="fa-solid fa-plus text-[10px] sm:text-xs text-pitch-700 group-hover:rotate-90 transition-transform duration-200"></i>
+                            <button id="header-add-item-btn" onclick="openItemModal()" class="hidden header-pill group bg-slate-50/80 hover:bg-pitch-50/90 text-slate-800 px-3 sm:px-4 py-2.5 rounded-xl border border-slate-200/90 hover:border-pitch-300 transition-all duration-200 items-center justify-center gap-2 active:scale-[0.98] shadow-2xs" title="Lägg till händelse">
+                                <span class="w-6 h-6 rounded-lg bg-pitch-100 border border-pitch-200 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-plus text-xs text-pitch-700 group-hover:rotate-90 transition-transform duration-200"></i>
                                 </span>
                                 <span class="text-xs sm:text-sm font-semibold text-slate-800 whitespace-nowrap">
                                     <span class="sm:hidden">Lägg till</span>
@@ -684,47 +684,47 @@
 
     <!-- Huvudinnehåll -->
     <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 flex-grow w-full">
-        <!-- Filter & Betalstatus (ren 3x2-layout för kategorier + fullbredd för Betalda/Obetalda på mobil) -->
-        <div class="mb-6 pb-3.5 sm:pb-4 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-2" id="filter-buttons">
+        <!-- Filter & Betalstatus (kompakt i mobilvy, oförändrad på desktop) -->
+        <div class="mb-4 sm:mb-6 pb-3 sm:pb-4 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-2.5" id="filter-buttons">
             <div class="grid grid-cols-3 sm:flex sm:items-center gap-1.5 sm:gap-2 w-full sm:w-auto">
-                <button onclick="setFilter('all')" data-filter="all" class="filter-btn active bg-slate-900 text-white hover:bg-slate-800 hover:text-white px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition justify-center flex items-center gap-1.5">
+                <button onclick="setFilter('all')" data-filter="all" class="filter-btn active bg-slate-900 text-white hover:bg-slate-800 hover:text-white px-2 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition justify-center flex items-center gap-1.5 sm:gap-2">
                     <span>Alla</span>
                 </button>
-                <button onclick="setFilter('match')" data-filter="match" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition justify-center flex items-center gap-1.5">
-                    <i class="fa-solid fa-futbol text-pitch-600 text-xs sm:text-sm shrink-0"></i><span class="truncate">Matcher</span>
+                <button onclick="setFilter('match')" data-filter="match" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition justify-center flex items-center gap-1.5 sm:gap-2">
+                    <i class="fa-solid fa-futbol text-pitch-600 text-sm shrink-0"></i><span class="truncate">Matcher</span>
                 </button>
-                <button onclick="setFilter('flight')" data-filter="flight" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition justify-center flex items-center gap-1.5">
-                    <i class="fa-solid fa-plane text-sky-600 text-xs sm:text-sm shrink-0"></i><span class="truncate">Flyg</span>
+                <button onclick="setFilter('flight')" data-filter="flight" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition justify-center flex items-center gap-1.5 sm:gap-2">
+                    <i class="fa-solid fa-plane text-sky-600 text-sm shrink-0"></i><span class="truncate">Flyg</span>
                 </button>
-                <button onclick="setFilter('hotel')" data-filter="hotel" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition justify-center flex items-center gap-1.5">
-                    <i class="fa-solid fa-bed text-indigo-600 text-xs sm:text-sm shrink-0"></i><span class="truncate">Hotell</span>
+                <button onclick="setFilter('hotel')" data-filter="hotel" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition justify-center flex items-center gap-1.5 sm:gap-2">
+                    <i class="fa-solid fa-bed text-indigo-600 text-sm shrink-0"></i><span class="truncate">Hotell</span>
                 </button>
-                <button onclick="setFilter('transport')" data-filter="transport" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition justify-center flex items-center gap-1.5">
-                    <i class="fa-solid fa-train-subway text-amber-600 text-xs sm:text-sm shrink-0"></i><span class="truncate">Transport</span>
+                <button onclick="setFilter('transport')" data-filter="transport" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition justify-center flex items-center gap-1.5 sm:gap-2">
+                    <i class="fa-solid fa-train-subway text-amber-600 text-sm shrink-0"></i><span class="truncate">Transport</span>
                 </button>
-                <button onclick="setFilter('activity')" data-filter="activity" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition justify-center flex items-center gap-1.5">
-                    <i class="fa-solid fa-beer-mug-empty text-rose-600 text-xs sm:text-sm shrink-0"></i><span class="truncate">Aktiviteter</span>
+                <button onclick="setFilter('activity')" data-filter="activity" class="filter-btn bg-white text-slate-700 hover:bg-slate-200 hover:text-slate-900 border border-slate-200 hover:border-slate-300 px-2 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition justify-center flex items-center gap-1.5 sm:gap-2">
+                    <i class="fa-solid fa-beer-mug-empty text-rose-600 text-sm shrink-0"></i><span class="truncate">Aktiviteter</span>
                 </button>
             </div>
 
-            <span class="hidden sm:inline-block h-4 w-px bg-slate-200 mx-0.5 shrink-0" aria-hidden="true"></span>
+            <span class="hidden sm:inline-block h-5 w-px bg-slate-200 mx-0.5 shrink-0" aria-hidden="true"></span>
 
-            <!-- Snabbfilter: Betalda / Obetalda (extra diskreta i mobilvyn) -->
-            <div class="flex items-center justify-between sm:justify-start gap-2 w-full sm:w-auto pt-2 sm:pt-0 border-t border-dashed border-slate-200/70 sm:border-t-0 sm:flex-1">
-                <div class="flex items-center gap-1.5">
-                    <button onclick="setPaymentFilter('paid')" data-payment-filter="paid" class="payment-filter-btn justify-center bg-transparent sm:bg-white text-slate-500 sm:text-slate-600 hover:bg-pitch-50/70 hover:text-pitch-900 border border-slate-200/70 sm:border-slate-200 hover:border-pitch-400 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg sm:rounded-xl text-[11px] sm:text-xs font-medium transition whitespace-nowrap flex items-center gap-1">
-                        <i class="fa-solid fa-circle-check text-pitch-600/70 text-[9px] sm:text-[10px]"></i><span>Betalda</span>
+            <!-- Snabbfilter: Betalda / Obetalda -->
+            <div class="flex items-center justify-between sm:justify-start gap-1.5 sm:gap-2 w-full sm:w-auto pt-2 sm:pt-0 border-t border-dashed border-slate-200/70 sm:border-t-0 sm:flex-1">
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                    <button onclick="setPaymentFilter('paid')" data-payment-filter="paid" class="payment-filter-btn justify-center bg-transparent sm:bg-white text-slate-600 hover:bg-pitch-50/70 hover:text-pitch-900 border border-slate-200/80 sm:border-slate-200 hover:border-pitch-400 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check text-pitch-600/80 text-xs"></i><span>Betalda</span>
                     </button>
-                    <button onclick="setPaymentFilter('unpaid')" data-payment-filter="unpaid" class="payment-filter-btn justify-center bg-transparent sm:bg-white text-slate-500 sm:text-slate-600 hover:bg-amber-50/70 hover:text-amber-900 border border-slate-200/70 sm:border-slate-200 hover:border-amber-400 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg sm:rounded-xl text-[11px] sm:text-xs font-medium transition whitespace-nowrap flex items-center gap-1">
-                        <i class="fa-regular fa-clock text-amber-600/70 text-[9px] sm:text-[10px]"></i><span>Obetalda</span>
+                    <button onclick="setPaymentFilter('unpaid')" data-payment-filter="unpaid" class="payment-filter-btn justify-center bg-transparent sm:bg-white text-slate-600 hover:bg-amber-50/70 hover:text-amber-900 border border-slate-200/80 sm:border-slate-200 hover:border-amber-400 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg sm:rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap flex items-center gap-1.5">
+                        <i class="fa-regular fa-clock text-amber-600/80 text-xs"></i><span>Obetalda</span>
                     </button>
                 </div>
 
                 <!-- Switch-knapp för förenklad vy -->
-                <button type="button" id="compact-view-switch" role="switch" aria-checked="false" onclick="toggleCompactView()" class="sm:ml-auto inline-flex items-center gap-2 px-2.5 py-1 sm:py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 transition cursor-pointer select-none shrink-0" title="Växla mellan detaljerad biljettvy och förenklad översikt">
-                    <span class="text-[11px] sm:text-xs">Förenklad vy</span>
-                    <span id="compact-view-track" class="relative inline-flex h-4 w-7 items-center rounded-full bg-slate-300 transition-colors duration-200">
-                        <span id="compact-view-thumb" class="inline-block h-3 w-3 transform rounded-full bg-white shadow-xs transition-transform duration-200 translate-x-0.5"></span>
+                <button type="button" id="compact-view-switch" role="switch" aria-checked="false" onclick="toggleCompactView()" class="sm:ml-auto inline-flex items-center gap-2 sm:gap-2.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg sm:rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs sm:text-sm font-semibold text-slate-700 transition cursor-pointer select-none shrink-0" title="Växla mellan detaljerad biljettvy och förenklad översikt">
+                    <span>Förenklad vy</span>
+                    <span id="compact-view-track" class="relative inline-flex h-4 w-8 sm:h-5 sm:w-9 items-center rounded-full bg-slate-300 transition-colors duration-200">
+                        <span id="compact-view-thumb" class="inline-block h-3 w-3 sm:h-4 sm:w-4 transform rounded-full bg-white shadow-xs transition-transform duration-200 translate-x-0.5"></span>
                     </span>
                 </button>
             </div>
@@ -734,30 +734,30 @@
         <div class="grid grid-cols-1 lg:grid-cols-3 lg:grid-rows-[auto_1fr] gap-6 sm:gap-8 items-start">
             <!-- VIP-pass: Fäst aktivitet -->
             <div id="pinned-item-card" class="bg-gradient-to-br from-pitch-50/80 via-white to-white rounded-2xl shadow-md border border-pitch-200/80 overflow-hidden order-1 lg:col-start-3 lg:row-start-1 transition-all duration-300">
-                <div id="pinned-item-header" class="bg-gradient-to-r from-pitch-600 via-pitch-700 to-pitch-800 text-white px-3.5 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between gap-2 relative">
-                    <div class="flex items-center gap-2">
-                        <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-white/15 border border-white/20 flex items-center justify-center shrink-0">
-                            <i class="fa-solid fa-thumbtack text-[10px] sm:text-[11px] text-amber-300"></i>
+                <div id="pinned-item-header" class="bg-gradient-to-r from-pitch-600 via-pitch-700 to-pitch-800 text-white px-4 py-2.5 sm:py-3 flex items-center justify-between gap-2 relative">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-7 h-7 rounded-lg bg-white/15 border border-white/20 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-thumbtack text-xs sm:text-sm text-amber-300"></i>
                         </span>
                         <div>
-                            <div class="hidden sm:block text-[10px] font-mono uppercase tracking-widest text-white/75 leading-none">VIP • I fokus</div>
-                            <h3 class="font-bold text-white text-xs sm:text-sm leading-tight sm:mt-0.5">Fäst aktivitet</h3>
+                            <div class="hidden sm:block text-[11px] font-mono uppercase tracking-widest text-white/80 leading-none">VIP • I fokus</div>
+                            <h3 class="font-bold text-white text-sm sm:text-base leading-tight sm:mt-0.5">Fäst aktivitet</h3>
                         </div>
                     </div>
                     <span class="inline-block w-5 sm:w-7 h-1.5 rounded-full bg-black/25 border border-white/15" aria-hidden="true"></span>
-                    <span id="pinned-item-badge" class="bg-black/25 text-white border border-white/15 text-[10px] font-bold uppercase tracking-wider px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full shrink-0">Ingen vald</span>
+                    <span id="pinned-item-badge" class="bg-black/25 text-white border border-white/15 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shrink-0">Ingen vald</span>
                 </div>
-                <div class="p-3 sm:p-5">
+                <div class="p-4 sm:p-5">
                     <div id="pinned-item-content">
                         <!-- Fylls i dynamiskt -->
                     </div>
                 </div>
-                <div id="pinned-item-footer" class="px-3.5 sm:px-4 py-1.5 sm:py-2 bg-slate-50/80 border-t border-dashed border-slate-200 flex items-center justify-between text-[10px] font-mono text-slate-400">
+                <div id="pinned-item-footer" class="px-4 py-2.5 bg-slate-50/80 border-t border-dashed border-slate-200 flex items-center justify-between text-xs font-mono text-slate-500">
                     <span class="inline-flex items-center gap-1.5 uppercase tracking-wider">
-                        <i class="fa-solid fa-id-badge text-amber-500"></i>
+                        <i class="fa-solid fa-id-badge text-amber-500 text-sm"></i>
                         <span>All Access • Snabbvy</span>
                     </span>
-                    <span id="pinned-item-pass-code" class="font-semibold text-slate-500">PASS #01</span>
+                    <span id="pinned-item-pass-code" class="font-semibold text-slate-600">PASS #01</span>
                 </div>
             </div>
 
@@ -772,13 +772,13 @@
                 <div id="budget-card" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative transition-all duration-300">
                     <div class="px-5 pt-5 pb-3.5 border-b-2 border-dashed border-slate-200 bg-slate-50/70">
                         <div class="flex items-center justify-between gap-2">
-                            <h3 class="font-bold text-slate-800 flex items-center gap-2">
-                                <i class="fa-solid fa-receipt text-pitch-600"></i>
+                            <h3 class="font-bold text-base sm:text-lg text-slate-800 flex items-center gap-2">
+                                <i class="fa-solid fa-receipt text-pitch-600 text-base"></i>
                                 <span>Budget</span>
                             </h3>
-                            <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-slate-400 bg-white border border-slate-200/80 px-2 py-0.5 rounded">Kvitto</span>
+                            <span class="text-xs font-mono font-bold uppercase tracking-widest text-slate-500 bg-white border border-slate-200/80 px-2.5 py-0.5 rounded">Kvitto</span>
                         </div>
-                        <div class="mt-1.5 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                        <div class="mt-1.5 flex items-center justify-between text-xs font-mono text-slate-500">
                             <span>MATCHDAY PLANNER</span>
                             <span>VALUTA: SEK</span>
                         </div>
@@ -804,7 +804,7 @@
                             <span class="w-[1px] h-full bg-slate-800"></span>
                             <span class="w-[2px] h-full bg-slate-800"></span>
                         </div>
-                        <span class="text-[10px] font-mono tracking-widest text-slate-400 uppercase">*** Resekalkyl ***</span>
+                        <span class="text-xs font-mono tracking-widest text-slate-500 uppercase">*** Resekalkyl ***</span>
                     </div>
                 </div>
 
@@ -812,34 +812,34 @@
                 <div id="checklist-card" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
                     <div class="px-5 pt-4 pb-3.5 bg-gradient-to-r from-teal-50/80 via-slate-50/70 to-white border-b border-slate-200/80">
                         <div class="flex items-center justify-between gap-2">
-                            <h3 class="font-bold text-slate-800 flex items-center gap-2">
-                                <span class="w-7 h-7 rounded-lg bg-teal-50 border border-teal-200/80 text-teal-600 flex items-center justify-center shrink-0">
-                                    <i class="fa-solid fa-suitcase-rolling text-xs"></i>
+                            <h3 class="font-bold text-base sm:text-lg text-slate-800 flex items-center gap-2">
+                                <span class="w-8 h-8 rounded-lg bg-teal-50 border border-teal-200/80 text-teal-600 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-suitcase-rolling text-sm"></i>
                                 </span>
                                 <span>Packlista</span>
                             </h3>
-                            <span id="checklist-progress" class="text-[11px] font-mono font-bold bg-white border border-slate-200/90 text-teal-700 px-2.5 py-0.5 rounded-full shadow-2xs">0/0</span>
+                            <span id="checklist-progress" class="text-xs sm:text-sm font-mono font-bold bg-white border border-slate-200/90 text-teal-700 px-3 py-0.5 rounded-full shadow-2xs">0/0</span>
                         </div>
                         <div class="mt-3">
-                            <div class="w-full bg-slate-200/80 rounded-full h-1.5 overflow-hidden">
-                                <div id="checklist-progress-bar" class="bg-teal-500 h-1.5 rounded-full transition-all duration-300" style="width: 0%"></div>
+                            <div class="w-full bg-slate-200/80 rounded-full h-2 overflow-hidden">
+                                <div id="checklist-progress-bar" class="bg-teal-500 h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
                             </div>
                         </div>
                     </div>
                     <div class="p-5">
                         <form onsubmit="addChecklistItem(event)" class="flex gap-2 mb-3.5">
-                            <input type="text" id="new-checklist-input" placeholder="T.ex. Matchtröja, Pass, Powerbank..." class="flex-grow min-w-0 text-sm bg-slate-50/70 border border-slate-300 rounded-xl px-3 py-2 focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal-500" required>
-                            <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-3.5 py-2 rounded-xl text-sm font-medium transition shadow-2xs shrink-0" title="Lägg till punkt">
-                                <i class="fa-solid fa-plus"></i>
+                            <input type="text" id="new-checklist-input" placeholder="T.ex. Matchtröja, Pass, Powerbank..." class="flex-grow min-w-0 text-sm bg-slate-50/70 border border-slate-300 rounded-xl px-3.5 py-2.5 focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal-500" required>
+                            <button type="submit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2.5 rounded-xl text-sm font-medium transition shadow-2xs shrink-0" title="Lägg till punkt">
+                                <i class="fa-solid fa-plus text-sm"></i>
                             </button>
                         </form>
                         <ul id="checklist-items" class="divide-y divide-dashed divide-slate-200/90 max-h-64 overflow-y-auto pr-1">
                             <!-- Fylls i dynamiskt -->
                         </ul>
                     </div>
-                    <div class="px-5 py-2.5 bg-slate-50/80 border-t border-dashed border-slate-200 flex items-center justify-between text-[10px] font-mono text-slate-400">
+                    <div class="px-5 py-2.5 bg-slate-50/80 border-t border-dashed border-slate-200 flex items-center justify-between text-xs font-mono text-slate-500">
                         <span class="inline-flex items-center gap-1.5 uppercase tracking-wider">
-                            <i class="fa-solid fa-tag text-teal-600/70"></i>
+                            <i class="fa-solid fa-tag text-teal-600/80 text-xs"></i>
                             <span>Bagagetagg • Handbage & Resväska</span>
                         </span>
                         <span id="checklist-status-label" class="font-semibold text-teal-700">0% klar</span>
@@ -851,23 +851,23 @@
 
     <!-- Sidfot med Export / Import / Ny resa -->
     <footer class="bg-white border-t border-slate-200 mt-auto">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-600">
             <div class="flex items-center gap-2">
-                <i class="fa-solid fa-futbol text-pitch-600"></i>
+                <i class="fa-solid fa-futbol text-pitch-600 text-sm"></i>
                 <span>MatchDay Planner • Din kompletta reseplanerare</span>
             </div>
             <div class="flex flex-wrap items-center justify-center gap-2">
                 <input type="file" id="import-trip-file" accept=".json,application/json" class="hidden" onchange="importTripData(event)">
-                <button type="button" onclick="openNewTripModal()" class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-3 py-1.5 rounded-lg transition">
-                    <i class="fa-solid fa-file-circle-plus text-pitch-600"></i>
+                <button type="button" onclick="openNewTripModal()" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-3.5 py-2 rounded-xl transition">
+                    <i class="fa-solid fa-file-circle-plus text-pitch-600 text-sm"></i>
                     <span>Ny resa</span>
                 </button>
-                <button type="button" onclick="triggerImportTrip()" class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-3 py-1.5 rounded-lg transition">
-                    <i class="fa-solid fa-folder-open text-sky-600"></i>
+                <button type="button" onclick="triggerImportTrip()" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-3.5 py-2 rounded-xl transition">
+                    <i class="fa-solid fa-folder-open text-sky-600 text-sm"></i>
                     <span>Öppna fil</span>
                 </button>
-                <button type="button" onclick="exportTripData()" class="inline-flex items-center gap-1.5 bg-pitch-600 hover:bg-pitch-700 text-white font-semibold px-3 py-1.5 rounded-lg transition shadow-2xs">
-                    <i class="fa-solid fa-download"></i>
+                <button type="button" onclick="exportTripData()" class="inline-flex items-center gap-2 bg-pitch-600 hover:bg-pitch-700 text-white font-semibold px-3.5 py-2 rounded-xl transition shadow-2xs">
+                    <i class="fa-solid fa-download text-sm"></i>
                     <span>Spara / Dela fil</span>
                 </button>
             </div>
@@ -2776,14 +2776,14 @@
                 track.classList.remove('bg-slate-300');
                 track.classList.add('bg-pitch-600');
                 thumb.classList.remove('translate-x-0.5');
-                thumb.classList.add('translate-x-3.5');
+                thumb.classList.add('translate-x-4');
             } else {
                 btn.classList.remove('border-pitch-400', 'bg-pitch-50/70', 'text-pitch-900');
                 btn.classList.add('border-slate-200', 'bg-white', 'text-slate-700');
                 track.classList.add('bg-slate-300');
                 track.classList.remove('bg-pitch-600');
                 thumb.classList.add('translate-x-0.5');
-                thumb.classList.remove('translate-x-3.5');
+                thumb.classList.remove('translate-x-4');
             }
         }
 
@@ -3049,61 +3049,60 @@
                 }
             }
             if (!rawFn) return null;
-
-            const compact = rawFn.replace(/\s+/g, '').toUpperCase();
+            const normalized = rawFn.replace(/\s+/g, '').toUpperCase();
             return {
-                display: rawFn.toUpperCase(),
-                flightAwareUrl: `https://www.flightaware.com/live/flight/${encodeURIComponent(compact)}`,
-                flightRadarUrl: `https://www.flightradar24.com/data/flights/${encodeURIComponent(compact.toLowerCase())}`
+                display: normalized,
+                flightAwareUrl: `https://www.flightaware.com/live/flight/${encodeURIComponent(normalized)}`,
+                flightRadarUrl: `https://www.flightradar24.com/${encodeURIComponent(normalized)}`
             };
         }
 
-        // Hämta färgschema för manuell flygstatus (Airport FIDS / Gate Sign)
+        // Hämta färgschema för manuell flygstatus (tvåfärgad pillerbricka)
         function getFlightStatusBadgeMeta(status) {
             const s = (status || '').trim();
             if (!s) return null;
             const map = {
                 'I tid': {
                     label: 'I tid',
-                    signClass: 'bg-emerald-950 border-emerald-500/70 text-emerald-50',
-                    headerClass: 'bg-emerald-900/90 text-emerald-300 border-b border-emerald-700/70',
-                    valueClass: 'text-emerald-300',
+                    leftClass: 'bg-emerald-800 text-emerald-300',
+                    rightClass: 'bg-emerald-950 text-emerald-100',
+                    borderClass: 'border-emerald-700',
                     icon: 'fa-circle-check'
                 },
                 'Gate öppen': {
                     label: 'Gate öppen',
-                    signClass: 'bg-sky-950 border-sky-400/80 text-sky-50',
-                    headerClass: 'bg-sky-900/90 text-sky-300 border-b border-sky-700/70',
-                    valueClass: 'text-sky-200',
+                    leftClass: 'bg-sky-800 text-sky-300',
+                    rightClass: 'bg-sky-950 text-sky-100',
+                    borderClass: 'border-sky-700',
                     icon: 'fa-door-open'
                 },
                 'Boarding': {
                     label: 'Boarding',
-                    signClass: 'bg-amber-400 border-amber-500 text-slate-950',
-                    headerClass: 'bg-amber-500/50 text-slate-900 border-b border-amber-600/30',
-                    valueClass: 'text-slate-950',
+                    leftClass: 'bg-amber-400 text-slate-950',
+                    rightClass: 'bg-amber-300 text-slate-950',
+                    borderClass: 'border-amber-400',
                     icon: 'fa-person-walking-luggage'
                 },
                 'Försenad': {
                     label: 'Försenad',
-                    signClass: 'bg-orange-950 border-orange-500/80 text-orange-50',
-                    headerClass: 'bg-orange-900/90 text-orange-300 border-b border-orange-700/70',
-                    valueClass: 'text-orange-300',
+                    leftClass: 'bg-orange-700 text-orange-100',
+                    rightClass: 'bg-orange-950 text-orange-100',
+                    borderClass: 'border-orange-600',
                     icon: 'fa-clock'
                 },
                 'Inställd': {
                     label: 'Inställd',
-                    signClass: 'bg-rose-950 border-rose-500/80 text-rose-50',
-                    headerClass: 'bg-rose-900/90 text-rose-300 border-b border-rose-700/70',
-                    valueClass: 'text-rose-300',
+                    leftClass: 'bg-rose-800 text-rose-200',
+                    rightClass: 'bg-rose-950 text-rose-100',
+                    borderClass: 'border-rose-700',
                     icon: 'fa-ban'
                 }
             };
             return map[s] || {
                 label: s,
-                signClass: 'bg-slate-900 border-slate-700 text-slate-100',
-                headerClass: 'bg-slate-800 text-slate-300 border-b border-slate-700',
-                valueClass: 'text-white',
+                leftClass: 'bg-slate-700 text-slate-200',
+                rightClass: 'bg-slate-900 text-white',
+                borderClass: 'border-slate-700',
                 icon: 'fa-circle-info'
             };
         }
@@ -3172,40 +3171,40 @@
         function renderCardStubFooter(item, stubLabel, actionHoverClass, centerGraphicHtml) {
             const isPaid = item.paid !== false;
             const paymentBadge = isPaid
-                ? `<button type="button" onclick="event.stopPropagation(); togglePaidStatus('${item.id}')" class="inline-flex items-center gap-1 text-[10px] font-sans font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 hover:bg-emerald-200 transition cursor-pointer" title="Klicka för att markera som obetald"><i class="fa-solid fa-circle-check text-[9px]"></i><span>Betald</span></button>`
-                : `<button type="button" onclick="event.stopPropagation(); togglePaidStatus('${item.id}')" class="inline-flex items-center gap-1 text-[10px] font-sans font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 hover:bg-amber-200 transition cursor-pointer" title="Klicka för att markera som betald"><i class="fa-regular fa-clock text-[9px]"></i><span>Obetald</span></button>`;
+                ? `<button type="button" onclick="event.stopPropagation(); togglePaidStatus('${item.id}')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-sans font-semibold px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 hover:bg-emerald-200 transition cursor-pointer" title="Klicka för att markera som obetald"><i class="fa-solid fa-circle-check text-xs"></i><span>Betald</span></button>`
+                : `<button type="button" onclick="event.stopPropagation(); togglePaidStatus('${item.id}')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-sans font-semibold px-3 py-1 rounded-full bg-amber-100 text-amber-800 hover:bg-amber-200 transition cursor-pointer" title="Klicka för att markera som betald"><i class="fa-regular fa-clock text-xs"></i><span>Obetald</span></button>`;
 
             const pinActiveClass = item.pinned
-                ? 'text-slate-700 bg-slate-200/80'
+                ? 'text-slate-800 bg-slate-200/90'
                 : `text-slate-500 ${actionHoverClass} hover:bg-slate-200/70`;
 
             return `
-                <div class="sm:w-44 shrink-0 px-3.5 py-2.5 sm:py-3 bg-slate-50/90 border-t-2 sm:border-t-0 sm:border-l-2 border-dashed border-slate-200 flex sm:flex-col items-center sm:items-stretch justify-between gap-2">
-                    <div class="flex sm:flex-col items-center sm:items-end justify-between gap-1 min-w-0">
-                        <span class="hidden sm:inline text-[10px] font-sans font-bold uppercase tracking-wider text-slate-400">${escapeHtml(stubLabel || 'Biljett')}</span>
+                <div class="sm:w-48 shrink-0 px-4 py-3 sm:py-3.5 bg-slate-50/90 border-t-2 sm:border-t-0 sm:border-l-2 border-dashed border-slate-200 flex sm:flex-col items-center sm:items-stretch justify-between gap-2.5">
+                    <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 min-w-0">
+                        <span class="hidden sm:inline text-xs font-sans font-bold uppercase tracking-wider text-slate-400">${escapeHtml(stubLabel || 'Biljett')}</span>
                         <div id="cost-cell-${item.id}" class="flex items-center gap-1">
-                            <button type="button" onclick="event.stopPropagation(); startInlineCostEdit('${item.id}')" class="font-sans text-sm font-extrabold tracking-tight text-slate-900 hover:text-slate-700 inline-flex items-center gap-1 transition cursor-pointer" title="Klicka för att snabbredigera kostnad">
+                            <button type="button" onclick="event.stopPropagation(); startInlineCostEdit('${item.id}')" class="font-sans text-lg sm:text-base font-extrabold tracking-tight text-slate-900 hover:text-slate-700 inline-flex items-center gap-1.5 transition cursor-pointer" title="Klicka för att snabbredigera kostnad">
                                 <span>${formatCurrency(item.cost)}</span>
-                                <i class="fa-solid fa-pen text-[10px] text-slate-400"></i>
+                                <i class="fa-solid fa-pen text-xs text-slate-400"></i>
                             </button>
                         </div>
                         <div class="flex flex-col sm:items-end gap-0.5">
                             ${paymentBadge}
-                            ${item.paymentMethod && isPaid ? `<span class="hidden sm:inline text-[10px] font-sans text-slate-400 truncate max-w-full">${escapeHtml(item.paymentMethod)}</span>` : ''}
+                            ${item.paymentMethod && isPaid ? `<span class="hidden sm:inline text-xs font-sans text-slate-500 truncate max-w-full">${escapeHtml(item.paymentMethod)}</span>` : ''}
                         </div>
                     </div>
 
                     ${centerGraphicHtml || ''}
 
-                    <div class="flex items-center justify-end gap-1.5 pt-0">
-                        <button type="button" onclick="event.stopPropagation(); togglePinItem('${item.id}')" class="w-6 h-6 rounded-lg flex items-center justify-center transition cursor-pointer ${pinActiveClass}" title="${item.pinned ? 'Lossa från Fäst aktivitet' : 'Fäst i Fäst aktivitet'}">
-                            <i class="fa-solid fa-thumbtack text-[11px]"></i>
+                    <div class="flex items-center justify-end gap-1.5 pt-0.5">
+                        <button type="button" onclick="event.stopPropagation(); togglePinItem('${item.id}')" class="w-9 h-9 sm:w-8 sm:h-8 rounded-xl flex items-center justify-center transition cursor-pointer ${pinActiveClass}" title="${item.pinned ? 'Lossa från Fäst aktivitet' : 'Fäst i Fäst aktivitet'}">
+                            <i class="fa-solid fa-thumbtack text-sm"></i>
                         </button>
-                        <button type="button" onclick="event.stopPropagation(); openItemModal('${item.id}')" class="w-6 h-6 rounded-lg flex items-center justify-center text-slate-500 ${actionHoverClass} hover:bg-slate-200/70 transition cursor-pointer" title="Redigera händelse">
-                            <i class="fa-solid fa-pen text-[11px]"></i>
+                        <button type="button" onclick="event.stopPropagation(); openItemModal('${item.id}')" class="w-9 h-9 sm:w-8 sm:h-8 rounded-xl flex items-center justify-center text-slate-500 ${actionHoverClass} hover:bg-slate-200/70 transition cursor-pointer" title="Redigera händelse">
+                            <i class="fa-solid fa-pen text-sm"></i>
                         </button>
-                        <button type="button" onclick="event.stopPropagation(); openDeleteConfirmModal('${item.id}')" class="w-6 h-6 rounded-lg flex items-center justify-center text-slate-500 hover:text-rose-600 hover:bg-rose-50 transition cursor-pointer" title="Ta bort händelse">
-                            <i class="fa-solid fa-trash-can text-[11px]"></i>
+                        <button type="button" onclick="event.stopPropagation(); openDeleteConfirmModal('${item.id}')" class="w-9 h-9 sm:w-8 sm:h-8 rounded-xl flex items-center justify-center text-slate-500 hover:text-rose-600 hover:bg-rose-50 transition cursor-pointer" title="Ta bort händelse">
+                            <i class="fa-solid fa-trash-can text-sm"></i>
                         </button>
                     </div>
                 </div>
@@ -3217,13 +3216,13 @@
                 const fullCardHtml = buildFullItineraryCardHtml(item, conflictSignature);
                 return `
                     <div id="compact-expanded-${item.id}" class="space-y-1.5">
-                        <div class="flex items-center justify-between px-3 py-1.5 bg-slate-100/90 border border-slate-200/90 rounded-xl text-[11px] text-slate-600">
+                        <div class="flex items-center justify-between px-3.5 py-2 bg-slate-100/90 border border-slate-200/90 rounded-xl text-xs sm:text-sm text-slate-600">
                             <span class="font-semibold flex items-center gap-1.5">
-                                <i class="fa-solid fa-up-right-and-down-left-from-center text-pitch-600 text-[10px]"></i>
+                                <i class="fa-solid fa-up-right-and-down-left-from-center text-pitch-600 text-xs"></i>
                                 <span>Detaljerad vy öppen</span>
                             </span>
-                            <button type="button" onclick="toggleCompactItemDetail('${item.id}')" class="font-semibold text-slate-700 hover:text-slate-950 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg hover:bg-white transition cursor-pointer">
-                                <i class="fa-solid fa-compress text-[10px]"></i>
+                            <button type="button" onclick="toggleCompactItemDetail('${item.id}')" class="font-semibold text-slate-700 hover:text-slate-950 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-white transition cursor-pointer">
+                                <i class="fa-solid fa-compress text-xs"></i>
                                 <span>Fäll ihop</span>
                             </button>
                         </div>
@@ -3279,28 +3278,28 @@
             }
 
             return `
-                <div id="itinerary-item-${item.id}" role="button" tabindex="0" onclick="toggleCompactItemDetail('${item.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCompactItemDetail('${item.id}');}" class="${pastCardClass} bg-white rounded-xl shadow-2xs border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-slate-200/90'} hover:border-pitch-400/80 hover:shadow-xs px-3.5 py-2.5 flex items-center justify-between gap-3 transition cursor-pointer select-none" title="Tryck för att visa detaljerad vy">
-                    <div class="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
-                        <span class="w-7 h-7 rounded-lg ${meta.bg} ${meta.text} flex items-center justify-center shrink-0" title="${escapeHtml(meta.label)}">
-                            <i class="fa-solid ${meta.icon} text-xs"></i>
+                <div id="itinerary-item-${item.id}" role="button" tabindex="0" onclick="toggleCompactItemDetail('${item.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCompactItemDetail('${item.id}');}" class="${pastCardClass} bg-white rounded-xl shadow-2xs border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-slate-200/90'} hover:border-pitch-400/80 hover:shadow-xs px-4 py-3.5 flex items-center justify-between gap-3 transition cursor-pointer select-none" title="Tryck för att visa detaljerad vy">
+                    <div class="flex items-center gap-3 min-w-0 flex-1">
+                        <span class="w-9 h-9 rounded-lg ${meta.bg} ${meta.text} flex items-center justify-center shrink-0" title="${escapeHtml(meta.label)}">
+                            <i class="fa-solid ${meta.icon} text-base"></i>
                         </span>
-                        <span class="font-mono text-xs sm:text-sm font-extrabold text-slate-800 shrink-0">${timeDisplay}</span>
+                        <span class="font-mono text-sm sm:text-base font-extrabold text-slate-800 shrink-0">${timeDisplay}</span>
                         <div class="min-w-0 flex-1">
-                            <div class="flex items-center gap-1.5 min-w-0">
-                                <span class="text-xs sm:text-sm font-bold text-slate-900 truncate">${escapeHtml(titleText)}</span>
-                                ${hasConflict ? `<button type="button" onclick="event.stopPropagation(); openAcceptConflictModal('${escapeHtml(conflictSignature)}')" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded shrink-0" title="Tidskrock">Krock</button>` : ''}
-                                ${past ? `<span class="text-[9px] font-semibold uppercase text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded shrink-0">Passerad</span>` : ''}
+                            <div class="flex items-center gap-2 min-w-0">
+                                <span class="text-base font-bold text-slate-900 truncate">${escapeHtml(titleText)}</span>
+                                ${hasConflict ? `<button type="button" onclick="event.stopPropagation(); openAcceptConflictModal('${escapeHtml(conflictSignature)}')" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-[11px] font-extrabold uppercase px-2 py-0.5 rounded shrink-0" title="Tidskrock">Krock</button>` : ''}
+                                ${past ? `<span class="text-[11px] font-semibold uppercase text-slate-500 bg-slate-100 px-2 py-0.5 rounded shrink-0">Passerad</span>` : ''}
                             </div>
-                            ${keySubInfo ? `<div class="text-[11px] text-slate-500 truncate mt-0.5">${escapeHtml(keySubInfo)}</div>` : ''}
+                            ${keySubInfo ? `<div class="text-xs sm:text-sm text-slate-600 truncate mt-0.5">${escapeHtml(keySubInfo)}</div>` : ''}
                         </div>
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                        ${item.ref ? `<span class="hidden sm:inline-block text-[10px] font-mono font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded">${escapeHtml(item.ref)}</span>` : ''}
-                        <button type="button" onclick="event.stopPropagation(); openItemModal('${item.id}')" class="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded-lg transition" title="Redigera">
-                            <i class="fa-solid fa-pen text-[11px]"></i>
+                        ${item.ref ? `<span class="hidden sm:inline-block text-xs font-mono font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded">${escapeHtml(item.ref)}</span>` : ''}
+                        <button type="button" onclick="event.stopPropagation(); openItemModal('${item.id}')" class="w-9 h-9 sm:w-8 sm:h-8 flex items-center justify-center text-slate-500 hover:text-slate-800 hover:bg-slate-100 rounded-lg transition" title="Redigera">
+                            <i class="fa-solid fa-pen text-sm"></i>
                         </button>
-                        <span class="w-6 h-6 rounded-lg text-slate-400 flex items-center justify-center" aria-hidden="true">
-                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                        <span class="w-8 h-8 sm:w-7 sm:h-7 rounded-lg text-slate-400 flex items-center justify-center" aria-hidden="true">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
                         </span>
                     </div>
                 </div>
@@ -3320,25 +3319,25 @@
             const hasConflict = Boolean(conflictSignature);
             const pastCardClass = past ? 'past-event-card' : '';
             const pastBadgeHtml = past
-                ? `<span class="text-[10px] font-bold uppercase tracking-wider bg-black/25 text-white/95 px-2 py-0.5 rounded shrink-0">Passerad</span>`
+                ? `<span class="text-xs font-bold uppercase tracking-wider bg-black/25 text-white/95 px-2.5 py-0.5 rounded shrink-0">Passerad</span>`
                 : '';
             const conflictBadgeHtml = hasConflict
-                ? `<button type="button" onclick="event.stopPropagation(); openAcceptConflictModal('${escapeHtml(conflictSignature)}')" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded inline-flex items-center gap-1 transition cursor-pointer shrink-0" title="Klicka för att acceptera tidskrocken och ta bort varningen"><i class="fa-solid fa-triangle-exclamation text-[9px]"></i>Tidskrock</button>`
+                ? `<button type="button" onclick="event.stopPropagation(); openAcceptConflictModal('${escapeHtml(conflictSignature)}')" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded inline-flex items-center gap-1 transition cursor-pointer shrink-0" title="Klicka för att acceptera tidskrocken och ta bort varningen"><i class="fa-solid fa-triangle-exclamation text-xs"></i>Tidskrock</button>`
                 : '';
 
             const renderNotesBlock = (hoverBorderClass, hoverBgClass, iconHoverClass) => `
-                <div id="notes-cell-${item.id}" class="mt-2.5">
+                <div id="notes-cell-${item.id}" class="mt-3">
                     ${item.notes ? `
-                        <button type="button" onclick="startInlineNotesEdit('${item.id}')" class="w-full text-left text-xs font-sans text-slate-600 bg-slate-50/90 ${hoverBgClass} px-3 py-2 rounded-xl border border-slate-200/80 ${hoverBorderClass} flex items-start justify-between gap-2 transition group/notes" title="Klicka för att snabbredigera anteckning">
-                            <span class="flex items-start gap-2">
-                                <i class="fa-regular fa-note-sticky text-slate-400 text-xs mt-0.5 shrink-0"></i>
-                                <span class="whitespace-pre-line leading-snug">${escapeHtml(item.notes)}</span>
+                        <button type="button" onclick="startInlineNotesEdit('${item.id}')" class="w-full text-left text-sm font-sans text-slate-700 bg-slate-50/90 ${hoverBgClass} px-3.5 py-2.5 rounded-xl border border-slate-200/80 ${hoverBorderClass} flex items-start justify-between gap-2.5 transition group/notes" title="Klicka för att snabbredigera anteckning">
+                            <span class="flex items-start gap-2.5">
+                                <i class="fa-regular fa-note-sticky text-slate-400 text-base mt-0.5 shrink-0"></i>
+                                <span class="whitespace-pre-line leading-relaxed">${escapeHtml(item.notes)}</span>
                             </span>
-                            <i class="fa-solid fa-pen text-[11px] text-slate-300 ${iconHoverClass} mt-0.5 shrink-0 transition"></i>
+                            <i class="fa-solid fa-pen text-xs text-slate-300 ${iconHoverClass} mt-0.5 shrink-0 transition"></i>
                         </button>
                     ` : `
-                        <button type="button" onclick="startInlineNotesEdit('${item.id}')" class="text-[11px] font-sans font-medium text-slate-400 hover:text-pitch-600 inline-flex items-center gap-1.5 py-0.5 transition">
-                            <i class="fa-regular fa-note-sticky text-xs"></i>
+                        <button type="button" onclick="startInlineNotesEdit('${item.id}')" class="text-xs sm:text-sm font-sans font-medium text-slate-500 hover:text-pitch-600 inline-flex items-center gap-1.5 py-1 transition">
+                            <i class="fa-regular fa-note-sticky text-sm"></i>
                             <span>+ Lägg till anteckning</span>
                         </button>
                     `}
@@ -3350,10 +3349,10 @@
                 const stubHtml = renderCardStubFooter(item, 'Matchbiljett', 'hover:text-pitch-700', renderBarcodeBars());
                 return `
                     <div id="itinerary-item-${item.id}" class="${pastCardClass} bg-white rounded-2xl shadow-sm border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-pitch-200/90'} hover:shadow-md transition relative overflow-hidden group">
-                        <div class="bg-gradient-to-r from-pitch-600 via-pitch-700 to-pitch-800 text-white px-4 py-1.5 flex items-center justify-between gap-2">
+                        <div class="bg-gradient-to-r from-pitch-600 via-pitch-700 to-pitch-800 text-white px-4 py-2.5 flex items-center justify-between gap-2">
                             <div class="flex items-center gap-2 min-w-0">
-                                <i class="fa-solid fa-futbol text-pitch-200 text-xs shrink-0"></i>
-                                <span class="text-[10px] font-bold uppercase tracking-widest text-pitch-100 shrink-0">${meta.label}</span>
+                                <i class="fa-solid fa-futbol text-pitch-200 text-base shrink-0"></i>
+                                <span class="text-xs font-bold uppercase tracking-widest text-pitch-100 shrink-0">${meta.label}</span>
                                 ${item.league ? `
                                     <span class="text-pitch-300/70">•</span>
                                     <span class="text-xs sm:text-sm font-bold truncate">${escapeHtml(item.league)}</span>
@@ -3363,7 +3362,7 @@
                                 ${conflictBadgeHtml}
                                 ${pastBadgeHtml}
                                 ${item.ref ? `
-                                    <span class="text-[10px] font-mono font-semibold bg-black/20 px-2 py-0.5 rounded shrink-0">
+                                    <span class="text-xs font-mono font-semibold bg-black/20 px-2.5 py-0.5 rounded shrink-0">
                                         Ref: ${escapeHtml(item.ref)}
                                     </span>
                                 ` : ''}
@@ -3371,38 +3370,38 @@
                         </div>
 
                         <div class="flex flex-col sm:flex-row">
-                            <div class="flex-1 px-4 py-3 sm:px-4 sm:py-3.5 bg-gradient-to-br from-pitch-50/40 via-white to-white min-w-0">
-                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div class="flex-1 px-4 py-3.5 sm:px-5 sm:py-4 bg-gradient-to-br from-pitch-50/40 via-white to-white min-w-0">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                                     <div class="min-w-0">
-                                        <div class="text-[10px] font-bold uppercase tracking-widest text-pitch-600 leading-none mb-0.5">${meta.label}</div>
-                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight leading-snug">
-                                            ${escapeHtml(item.homeTeam)} <span class="text-slate-400 font-semibold mx-1 text-xs sm:text-sm">vs</span> ${escapeHtml(item.awayTeam)}
+                                        <div class="text-xs font-bold uppercase tracking-widest text-pitch-600 leading-none mb-1">${meta.label}</div>
+                                        <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight leading-snug">
+                                            ${escapeHtml(item.homeTeam)} <span class="text-slate-400 font-semibold mx-1 text-sm sm:text-base">vs</span> ${escapeHtml(item.awayTeam)}
                                         </h3>
                                     </div>
-                                    <div class="inline-flex items-center gap-1.5 bg-pitch-50 border border-pitch-200/80 px-2.5 py-1 rounded-xl shrink-0 self-start sm:self-auto">
-                                        <i class="fa-regular fa-clock text-pitch-600 text-xs"></i>
-                                        <span class="text-[10px] font-semibold uppercase tracking-wider text-pitch-700">Avspark</span>
-                                        <span class="text-xs sm:text-sm font-extrabold font-mono text-pitch-950">${escapeHtml(item.time)}</span>
+                                    <div class="inline-flex items-center gap-2 bg-pitch-50 border border-pitch-200/80 px-3 py-1.5 rounded-xl shrink-0 self-start sm:self-auto">
+                                        <i class="fa-regular fa-clock text-pitch-600 text-base"></i>
+                                        <span class="text-xs font-semibold uppercase tracking-wider text-pitch-700">Avspark</span>
+                                        <span class="text-base font-extrabold font-mono text-pitch-950">${escapeHtml(item.time)}</span>
                                     </div>
                                 </div>
 
                                 ${(item.stadium || seatDisplay) ? `
-                                    <div class="mt-2.5 pt-2 border-t border-pitch-100/80 grid grid-cols-1 ${item.stadium && seatDisplay ? 'sm:grid-cols-2' : ''} gap-2 text-xs">
+                                    <div class="mt-3 pt-2.5 border-t border-pitch-100/80 grid grid-cols-1 ${item.stadium && seatDisplay ? 'sm:grid-cols-2' : ''} gap-2.5 text-sm">
                                         ${item.stadium ? `
                                             <div class="min-w-0">
-                                                <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Arena</div>
+                                                <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Arena</div>
                                                 <a href="${getGoogleMapsUrl(item.stadium)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-pitch-700 hover:text-pitch-800 hover:underline truncate max-w-full" title="Öppna arenan i Google Maps">
-                                                    <i class="fa-solid fa-map-location-dot shrink-0"></i>
+                                                    <i class="fa-solid fa-map-location-dot text-base shrink-0"></i>
                                                     <span class="truncate">${escapeHtml(item.stadium)}</span>
-                                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70 shrink-0"></i>
+                                                    <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-70 shrink-0"></i>
                                                 </a>
                                             </div>
                                         ` : ''}
                                         ${seatDisplay ? `
                                             <div class="min-w-0">
-                                                <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Sittplats</div>
+                                                <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Sittplats</div>
                                                 <span class="inline-flex items-center gap-1.5 font-semibold text-slate-800 truncate max-w-full">
-                                                    <i class="fa-solid fa-ticket text-pitch-600 shrink-0"></i>
+                                                    <i class="fa-solid fa-ticket text-pitch-600 text-base shrink-0"></i>
                                                     <span class="truncate">${escapeHtml(seatDisplay)}</span>
                                                 </span>
                                             </div>
@@ -3433,10 +3432,10 @@
 
                 return `
                     <div id="itinerary-item-${item.id}" class="${pastCardClass} bg-white rounded-2xl shadow-sm border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-sky-200/90'} hover:shadow-md transition relative overflow-hidden group">
-                        <div class="bg-gradient-to-r from-sky-600 via-sky-700 to-sky-800 text-white px-4 py-1.5 flex items-center justify-between gap-2">
+                        <div class="bg-gradient-to-r from-sky-600 via-sky-700 to-sky-800 text-white px-4 py-2.5 flex items-center justify-between gap-2">
                             <div class="flex items-center gap-2 min-w-0">
-                                <i class="fa-solid fa-plane text-sky-200 text-xs shrink-0"></i>
-                                <span class="text-[10px] font-bold uppercase tracking-widest text-sky-100 shrink-0">${meta.label}</span>
+                                <i class="fa-solid fa-plane text-sky-200 text-base shrink-0"></i>
+                                <span class="text-xs font-bold uppercase tracking-widest text-sky-100 shrink-0">${meta.label}</span>
                                 <span class="text-sky-300/70">•</span>
                                 <span class="text-xs sm:text-sm font-bold truncate">${escapeHtml(item.title)}</span>
                             </div>
@@ -3444,7 +3443,7 @@
                                 ${conflictBadgeHtml}
                                 ${pastBadgeHtml}
                                 ${item.ref ? `
-                                    <span class="text-[10px] font-mono font-semibold bg-black/20 px-2 py-0.5 rounded shrink-0">
+                                    <span class="text-xs font-mono font-semibold bg-black/20 px-2.5 py-0.5 rounded shrink-0">
                                         Ref: ${escapeHtml(item.ref)}
                                     </span>
                                 ` : ''}
@@ -3452,15 +3451,15 @@
                         </div>
 
                         <div class="flex flex-col sm:flex-row">
-                            <div class="flex-1 px-4 py-3 sm:px-4 sm:py-3.5 bg-gradient-to-br from-sky-50/40 via-white to-white min-w-0">
+                            <div class="flex-1 px-4 py-3.5 sm:px-5 sm:py-4 bg-gradient-to-br from-sky-50/40 via-white to-white min-w-0">
                                 <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3">
                                     <div class="min-w-0">
-                                        <div class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Från</div>
-                                        <div class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 leading-none mt-0.5">${escapeHtml(fromAirport.code)}</div>
-                                        <div class="text-[11px] text-slate-500 truncate mt-0.5" title="${escapeHtml(fromAirport.name)}">${escapeHtml(fromAirport.name)}</div>
-                                        <div class="mt-1.5 inline-flex items-center gap-1.5 bg-sky-50 border border-sky-200/80 px-2 py-0.5 rounded-lg">
-                                            <span class="text-[9px] font-semibold uppercase tracking-wider text-sky-700">Avgång</span>
-                                            <span class="text-xs font-extrabold font-mono text-sky-950">${escapeHtml(item.time)}</span>
+                                        <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Från</div>
+                                        <div class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 leading-none mt-0.5">${escapeHtml(fromAirport.code)}</div>
+                                        <div class="text-xs sm:text-sm text-slate-600 truncate mt-1" title="${escapeHtml(fromAirport.name)}">${escapeHtml(fromAirport.name)}</div>
+                                        <div class="mt-2 inline-flex items-center gap-1.5 bg-sky-50 border border-sky-200/80 px-2.5 py-1 rounded-lg">
+                                            <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-700">Avgång</span>
+                                            <span class="text-sm font-extrabold font-mono text-sky-950">${escapeHtml(item.time)}</span>
                                         </div>
                                     </div>
 
@@ -3468,24 +3467,24 @@
                                         <div class="flex items-center gap-1 text-sky-500">
                                             <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
                                             <span class="w-5 sm:w-10 border-t-2 border-dashed border-sky-300"></span>
-                                            <i class="fa-solid fa-plane text-sky-600 text-xs sm:text-sm"></i>
+                                            <i class="fa-solid fa-plane text-sky-600 text-base"></i>
                                             <span class="w-5 sm:w-10 border-t-2 border-dashed border-sky-300"></span>
                                             <span class="w-1.5 h-1.5 rounded-full bg-sky-600"></span>
                                         </div>
-                                        <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mt-1">${flightInfo ? escapeHtml(flightInfo.display) : 'Direkt / Flyg'}</span>
+                                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">${flightInfo ? escapeHtml(flightInfo.display) : 'Direkt / Flyg'}</span>
                                     </div>
 
                                     <div class="min-w-0 text-right">
-                                        <div class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Till</div>
-                                        <div class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 leading-none mt-0.5">${escapeHtml(toAirport.code)}</div>
-                                        <div class="text-[11px] text-slate-500 truncate mt-0.5" title="${escapeHtml(toAirport.name)}">${escapeHtml(toAirport.name)}</div>
+                                        <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Till</div>
+                                        <div class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 leading-none mt-0.5">${escapeHtml(toAirport.code)}</div>
+                                        <div class="text-xs sm:text-sm text-slate-600 truncate mt-1" title="${escapeHtml(toAirport.name)}">${escapeHtml(toAirport.name)}</div>
                                         ${hasArrival ? `
-                                            <div class="mt-1.5 inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200/80 px-2 py-0.5 rounded-lg">
-                                                <span class="text-[9px] font-semibold uppercase tracking-wider text-slate-500">Ankomst</span>
-                                                <span class="text-xs font-extrabold font-mono text-slate-900">${escapeHtml(item.arrivalTime)}</span>
+                                            <div class="mt-2 inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-lg">
+                                                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Ankomst</span>
+                                                <span class="text-sm font-extrabold font-mono text-slate-900">${escapeHtml(item.arrivalTime)}</span>
                                             </div>
                                         ` : `
-                                            <div class="mt-1.5 inline-flex items-center gap-1 text-[11px] text-slate-400 py-0.5">
+                                            <div class="mt-2 inline-flex items-center gap-1 text-xs text-slate-400 py-1">
                                                 <span>Ankomst ej angiven</span>
                                             </div>
                                         `}
@@ -3493,64 +3492,70 @@
                                 </div>
 
                                 ${hasBoardingDetails ? `
-                                    <div class="mt-2.5 pt-2 border-t border-sky-100/80 flex flex-wrap items-center gap-1.5 text-xs">
-                                        <div class="inline-flex items-stretch rounded-lg overflow-hidden border border-sky-800 bg-sky-950 text-white shadow-2xs" title="Terminal">
-                                            <span class="px-1.5 py-0.5 bg-sky-900/95 border-r border-sky-800/80 inline-flex items-center gap-1 text-[9px] font-mono font-bold uppercase tracking-wider text-sky-300">
-                                                <i class="fa-solid fa-building text-[9px]"></i>
-                                                <span>Term</span>
-                                            </span>
-                                            <span class="px-2 py-0.5 font-mono font-extrabold text-[11px] tracking-wide ${item.terminal ? 'text-white' : 'text-sky-400/50'}">
-                                                ${item.terminal ? escapeHtml(item.terminal.toUpperCase()) : '—'}
-                                            </span>
-                                        </div>
-
-                                        <div class="inline-flex items-stretch rounded-lg overflow-hidden border border-amber-500 bg-amber-400 text-slate-950 shadow-2xs" title="Gate">
-                                            <span class="px-1.5 py-0.5 bg-amber-500/55 border-r border-amber-600/30 inline-flex items-center gap-1 text-[9px] font-mono font-extrabold uppercase tracking-wider text-slate-900">
-                                                <i class="fa-solid fa-door-open text-[9px]"></i>
-                                                <span>Gate</span>
-                                            </span>
-                                            <span class="px-2 py-0.5 font-mono font-black text-[11px] tracking-wide ${item.gate ? 'text-slate-950' : 'text-slate-900/45'}">
-                                                ${item.gate ? escapeHtml(item.gate.toUpperCase()) : '—'}
-                                            </span>
-                                        </div>
-
-                                        <div class="inline-flex items-stretch rounded-lg overflow-hidden border border-emerald-800 bg-emerald-950 text-white shadow-2xs" title="Sittplats">
-                                            <span class="px-1.5 py-0.5 bg-emerald-900/95 border-r border-emerald-800/80 inline-flex items-center gap-1 text-[9px] font-mono font-bold uppercase tracking-wider text-emerald-300">
-                                                <i class="fa-solid fa-chair text-[9px]"></i>
-                                                <span>Plats</span>
-                                            </span>
-                                            <span class="px-2 py-0.5 font-mono font-extrabold text-[11px] tracking-wide ${item.seat ? 'text-emerald-200' : 'text-emerald-400/50'}">
-                                                ${item.seat ? escapeHtml(item.seat.toUpperCase()) : '—'}
-                                            </span>
-                                        </div>
-
-                                        ${statusMeta ? `
-                                            <div class="inline-flex items-stretch rounded-lg overflow-hidden border ${statusMeta.signClass} shadow-2xs" title="Flygstatus">
-                                                <span class="px-1.5 py-0.5 ${statusMeta.headerClass.replace('border-b', 'border-r')} inline-flex items-center gap-1 text-[9px] font-mono font-bold uppercase tracking-wider">
-                                                    <i class="fa-solid ${statusMeta.icon} text-[9px]"></i>
+                                    <div class="mt-2.5 sm:mt-3 pt-2 sm:pt-2.5 border-t border-sky-100/80">
+                                        <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar">
+                                            <!-- Terminal -->
+                                            <div class="inline-flex items-stretch rounded-lg overflow-hidden border border-sky-800 font-mono text-[10px] sm:text-xs leading-none shrink-0 shadow-2xs" title="Terminal">
+                                                <span class="bg-sky-800 text-sky-200 px-1.5 sm:px-2 py-1 sm:py-1.5 inline-flex items-center gap-1 font-semibold uppercase tracking-wider">
+                                                    <i class="fa-solid fa-building text-[9px] sm:text-[11px]"></i>
+                                                    <span>Term</span>
                                                 </span>
-                                                <span class="px-2 py-0.5 font-mono font-extrabold text-[11px] uppercase tracking-wider ${statusMeta.valueClass}">
-                                                    ${escapeHtml(statusMeta.label)}
+                                                <span class="bg-sky-950 text-white px-2 sm:px-2.5 py-1 sm:py-1.5 inline-flex items-center font-bold uppercase tracking-wide">
+                                                    ${item.terminal ? escapeHtml(item.terminal.toUpperCase()) : '—'}
                                                 </span>
                                             </div>
-                                        ` : ''}
+
+                                            <!-- Gate -->
+                                            <div class="inline-flex items-stretch rounded-lg overflow-hidden border border-amber-400 font-mono text-[10px] sm:text-xs leading-none shrink-0 shadow-2xs" title="Gate">
+                                                <span class="bg-amber-400 text-slate-950 px-1.5 sm:px-2 py-1 sm:py-1.5 inline-flex items-center gap-1 font-semibold uppercase tracking-wider">
+                                                    <i class="fa-solid fa-door-open text-[9px] sm:text-[11px]"></i>
+                                                    <span>Gate</span>
+                                                </span>
+                                                <span class="bg-amber-300 text-slate-950 px-2 sm:px-2.5 py-1 sm:py-1.5 inline-flex items-center font-bold uppercase tracking-wide">
+                                                    ${item.gate ? escapeHtml(item.gate.toUpperCase()) : '—'}
+                                                </span>
+                                            </div>
+
+                                            <!-- Sittplats -->
+                                            <div class="inline-flex items-stretch rounded-lg overflow-hidden border border-emerald-700 font-mono text-[10px] sm:text-xs leading-none shrink-0 shadow-2xs" title="Sittplats">
+                                                <span class="bg-emerald-800 text-emerald-200 px-1.5 sm:px-2 py-1 sm:py-1.5 inline-flex items-center gap-1 font-semibold uppercase tracking-wider">
+                                                    <i class="fa-solid fa-chair text-[9px] sm:text-[11px]"></i>
+                                                    <span>Plats</span>
+                                                </span>
+                                                <span class="bg-emerald-950 text-white px-2 sm:px-2.5 py-1 sm:py-1.5 inline-flex items-center font-bold uppercase tracking-wide">
+                                                    ${item.seat ? escapeHtml(item.seat.toUpperCase()) : '—'}
+                                                </span>
+                                            </div>
+
+                                            ${statusMeta ? `
+                                                <!-- Flygstatus -->
+                                                <div class="inline-flex items-stretch rounded-lg overflow-hidden border ${statusMeta.borderClass} font-mono text-[10px] sm:text-xs leading-none shrink-0 shadow-2xs" title="Flygstatus">
+                                                    <span class="${statusMeta.leftClass} px-1.5 sm:px-2 py-1 sm:py-1.5 inline-flex items-center justify-center">
+                                                        <i class="fa-solid ${statusMeta.icon} text-[9px] sm:text-[11px]"></i>
+                                                    </span>
+                                                    <span class="${statusMeta.rightClass} px-2 sm:px-2.5 py-1 sm:py-1.5 inline-flex items-center font-bold uppercase tracking-wide">
+                                                        ${escapeHtml(statusMeta.label)}
+                                                    </span>
+                                                </div>
+                                            ` : ''}
+                                        </div>
                                     </div>
                                 ` : ''}
 
                                 ${flightInfo ? `
-                                    <div class="mt-2 pt-2 border-t border-sky-100/70 flex flex-wrap items-center justify-between gap-2 text-xs">
-                                        <div class="inline-flex items-center gap-1.5 text-slate-500 text-[11px]">
-                                            <i class="fa-solid fa-plane-circle-check text-sky-600"></i>
-                                            <span>Live-spårning (<span class="font-mono font-semibold text-slate-700">${escapeHtml(flightInfo.display)}</span>):</span>
+                                    <div class="mt-2 pt-2 border-t border-sky-100/70 flex items-center justify-between gap-2 text-xs">
+                                        <div class="inline-flex items-center gap-1.5 text-slate-600 min-w-0 truncate">
+                                            <i class="fa-solid fa-plane-circle-check text-sky-600 text-sm shrink-0"></i>
+                                            <span class="truncate">Live-spårning (<span class="font-bold text-slate-900">${escapeHtml(flightInfo.display)}</span>):</span>
                                         </div>
-                                        <div class="flex items-center gap-1.5">
-                                            <a href="${flightInfo.flightAwareUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-sky-700 hover:text-sky-800 bg-sky-50 hover:bg-sky-100 border border-sky-200/80 px-2 py-0.5 rounded-lg text-[10px] transition" title="Öppna live-status på FlightAware">
+                                        <div class="flex items-center gap-1.5 shrink-0">
+                                            <a href="${flightInfo.flightAwareUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-sky-700 hover:text-sky-900 bg-sky-50/80 hover:bg-sky-100 border border-sky-200 px-2.5 py-1 rounded-lg text-[11px] sm:text-xs transition" title="Öppna live-status på FlightAware">
                                                 <span>FlightAware</span>
-                                                <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-75"></i>
+                                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-75"></i>
                                             </a>
-                                            <a href="${flightInfo.flightRadarUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-slate-700 hover:text-slate-900 bg-slate-100 hover:bg-slate-200/80 border border-slate-200/80 px-2 py-0.5 rounded-lg text-[10px] transition" title="Öppna live-status på Flightradar24">
+                                            <a href="${flightInfo.flightRadarUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-slate-700 hover:text-slate-950 bg-slate-100/80 hover:bg-slate-200 border border-slate-200 px-2.5 py-1 rounded-lg text-[11px] sm:text-xs transition" title="Öppna live-status på Flightradar24">
                                                 <span>Flightradar24</span>
-                                                <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-75"></i>
+                                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-75"></i>
                                             </a>
                                         </div>
                                     </div>
@@ -3573,10 +3578,10 @@
 
                 return `
                     <div id="itinerary-item-${item.id}" class="${pastCardClass} bg-white rounded-2xl shadow-sm border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-amber-200/90'} hover:shadow-md transition relative overflow-hidden group">
-                        <div class="bg-gradient-to-r from-amber-500 via-amber-600 to-amber-700 text-white px-4 py-1.5 flex items-center justify-between gap-2">
+                        <div class="bg-gradient-to-r from-amber-500 via-amber-600 to-amber-700 text-white px-4 py-2.5 flex items-center justify-between gap-2">
                             <div class="flex items-center gap-2 min-w-0">
-                                <i class="fa-solid fa-train-subway text-amber-100 text-xs shrink-0"></i>
-                                <span class="text-[10px] font-bold uppercase tracking-widest text-amber-100 shrink-0">${meta.label}</span>
+                                <i class="fa-solid fa-train-subway text-amber-100 text-base shrink-0"></i>
+                                <span class="text-xs font-bold uppercase tracking-widest text-amber-100 shrink-0">${meta.label}</span>
                                 <span class="text-amber-200/70">•</span>
                                 <span class="text-xs sm:text-sm font-bold truncate">${escapeHtml(item.title)}</span>
                             </div>
@@ -3584,7 +3589,7 @@
                                 ${conflictBadgeHtml}
                                 ${pastBadgeHtml}
                                 ${item.ref ? `
-                                    <span class="text-[10px] font-mono font-semibold bg-black/20 px-2 py-0.5 rounded shrink-0">
+                                    <span class="text-xs font-mono font-semibold bg-black/20 px-2.5 py-0.5 rounded shrink-0">
                                         Ref: ${escapeHtml(item.ref)}
                                     </span>
                                 ` : ''}
@@ -3592,14 +3597,14 @@
                         </div>
 
                         <div class="flex flex-col sm:flex-row">
-                            <div class="flex-1 px-4 py-3 sm:px-4 sm:py-3.5 bg-gradient-to-br from-amber-50/40 via-white to-white min-w-0">
+                            <div class="flex-1 px-4 py-3.5 sm:px-5 sm:py-4 bg-gradient-to-br from-amber-50/40 via-white to-white min-w-0">
                                 <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3">
                                     <div class="min-w-0">
-                                        <div class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Från</div>
-                                        <div class="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 leading-snug mt-0.5 truncate" title="${escapeHtml(fromStop)}">${escapeHtml(fromStop)}</div>
-                                        <div class="mt-1.5 inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200/80 px-2 py-0.5 rounded-lg">
-                                            <span class="text-[9px] font-semibold uppercase tracking-wider text-amber-700">Avgång</span>
-                                            <span class="text-xs font-extrabold font-mono text-amber-950">${escapeHtml(item.time)}</span>
+                                        <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Från</div>
+                                        <div class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-snug mt-0.5 truncate" title="${escapeHtml(fromStop)}">${escapeHtml(fromStop)}</div>
+                                        <div class="mt-2 inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200/80 px-2.5 py-1 rounded-lg">
+                                            <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-700">Avgång</span>
+                                            <span class="text-sm font-extrabold font-mono text-amber-950">${escapeHtml(item.time)}</span>
                                         </div>
                                     </div>
 
@@ -3607,23 +3612,23 @@
                                         <div class="flex items-center gap-1 text-amber-500">
                                             <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
                                             <span class="w-5 sm:w-10 border-t-2 border-dotted border-amber-400"></span>
-                                            <i class="fa-solid fa-train-subway text-amber-600 text-xs sm:text-sm"></i>
+                                            <i class="fa-solid fa-train-subway text-amber-600 text-base"></i>
                                             <span class="w-5 sm:w-10 border-t-2 border-dotted border-amber-400"></span>
                                             <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
                                         </div>
-                                        <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mt-1">Sträcka</span>
+                                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Sträcka</span>
                                     </div>
 
                                     <div class="min-w-0 text-right">
-                                        <div class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Till</div>
-                                        <div class="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 leading-snug mt-0.5 truncate" title="${escapeHtml(toStop)}">${escapeHtml(toStop)}</div>
+                                        <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Till</div>
+                                        <div class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-snug mt-0.5 truncate" title="${escapeHtml(toStop)}">${escapeHtml(toStop)}</div>
                                         ${hasArrival ? `
-                                            <div class="mt-1.5 inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200/80 px-2 py-0.5 rounded-lg">
-                                                <span class="text-[9px] font-semibold uppercase tracking-wider text-slate-500">Ankomst</span>
-                                                <span class="text-xs font-extrabold font-mono text-slate-900">${escapeHtml(item.arrivalTime)}</span>
+                                            <div class="mt-2 inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-lg">
+                                                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Ankomst</span>
+                                                <span class="text-sm font-extrabold font-mono text-slate-900">${escapeHtml(item.arrivalTime)}</span>
                                             </div>
                                         ` : `
-                                            <div class="mt-1.5 inline-flex items-center gap-1 text-[11px] text-slate-400 py-0.5">
+                                            <div class="mt-2 inline-flex items-center gap-1 text-xs text-slate-400 py-1">
                                                 <span>Ankomst ej angiven</span>
                                             </div>
                                         `}
@@ -3640,19 +3645,19 @@
 
             if (item.type === 'hotel') {
                 const roomKeyCenter = `
-                    <div class="flex items-center justify-end gap-1 text-indigo-400/80 shrink-0" aria-hidden="true" title="Room Key">
-                        <span class="hidden sm:inline text-[9px] font-sans font-semibold tracking-wider uppercase">Room Key</span>
-                        <i class="fa-solid fa-bed text-xs"></i>
+                    <div class="flex items-center justify-end gap-1.5 text-indigo-500/80 shrink-0" aria-hidden="true" title="Room Key">
+                        <span class="hidden sm:inline text-xs font-sans font-semibold tracking-wider uppercase">Room Key</span>
+                        <i class="fa-solid fa-bed text-base"></i>
                     </div>
                 `;
                 const stubHtml = renderCardStubFooter(item, 'Bokning', 'hover:text-slate-900', roomKeyCenter);
 
                 return `
                     <div id="itinerary-item-${item.id}" class="${pastCardClass} bg-white rounded-2xl shadow-sm border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-indigo-200/90'} hover:shadow-md transition relative overflow-hidden group">
-                        <div class="bg-gradient-to-r from-indigo-600 via-indigo-600 to-indigo-700 text-white px-4 py-1.5 flex items-center justify-between gap-2">
+                        <div class="bg-gradient-to-r from-indigo-600 via-indigo-600 to-indigo-700 text-white px-4 py-2.5 flex items-center justify-between gap-2">
                             <div class="flex items-center gap-2 min-w-0">
-                                <i class="fa-solid fa-key text-indigo-200 text-xs shrink-0"></i>
-                                <span class="text-[10px] font-sans font-bold uppercase tracking-wider text-indigo-100 shrink-0">${meta.label}</span>
+                                <i class="fa-solid fa-key text-indigo-200 text-base shrink-0"></i>
+                                <span class="text-xs font-sans font-bold uppercase tracking-wider text-indigo-100 shrink-0">${meta.label}</span>
                                 <span class="text-indigo-300/80">•</span>
                                 <span class="text-xs sm:text-sm font-sans font-bold truncate">Boende & Incheckning</span>
                             </div>
@@ -3660,7 +3665,7 @@
                                 ${conflictBadgeHtml}
                                 ${pastBadgeHtml}
                                 ${item.ref ? `
-                                    <span class="text-[10px] font-mono font-semibold bg-black/20 px-2 py-0.5 rounded-md shrink-0">
+                                    <span class="text-xs font-mono font-semibold bg-black/20 px-2.5 py-0.5 rounded-md shrink-0">
                                         Ref: ${escapeHtml(item.ref)}
                                     </span>
                                 ` : ''}
@@ -3668,28 +3673,28 @@
                         </div>
 
                         <div class="flex flex-col sm:flex-row">
-                            <div class="flex-1 px-4 py-3 sm:px-4 sm:py-3.5 bg-white min-w-0">
-                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div class="flex-1 px-4 py-3.5 sm:px-5 sm:py-4 bg-white min-w-0">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                                     <div class="min-w-0">
-                                        <div class="text-[10px] font-sans font-bold uppercase tracking-wider text-indigo-600 leading-none mb-0.5">${meta.label}</div>
-                                        <h3 class="text-base sm:text-lg font-sans font-bold text-slate-900 tracking-tight leading-snug">
+                                        <div class="text-xs font-sans font-bold uppercase tracking-wider text-indigo-600 leading-none mb-1">${meta.label}</div>
+                                        <h3 class="text-lg sm:text-xl font-sans font-bold text-slate-900 tracking-tight leading-snug">
                                             ${escapeHtml(item.title)}
                                         </h3>
                                     </div>
-                                    <div class="inline-flex items-center gap-1.5 bg-indigo-50/80 border border-indigo-200/80 px-2.5 py-1 rounded-xl shrink-0 self-start sm:self-auto">
-                                        <i class="fa-regular fa-clock text-indigo-600 text-xs"></i>
-                                        <span class="text-[10px] font-sans font-bold uppercase tracking-wider text-indigo-700">Tid</span>
-                                        <span class="text-xs sm:text-sm font-mono font-bold text-indigo-950">${escapeHtml(item.time)}</span>
+                                    <div class="inline-flex items-center gap-2 bg-indigo-50/80 border border-indigo-200/80 px-3 py-1.5 rounded-xl shrink-0 self-start sm:self-auto">
+                                        <i class="fa-regular fa-clock text-indigo-600 text-base"></i>
+                                        <span class="text-xs font-sans font-bold uppercase tracking-wider text-indigo-700">Tid</span>
+                                        <span class="text-base font-mono font-bold text-indigo-950">${escapeHtml(item.time)}</span>
                                     </div>
                                 </div>
 
                                 ${item.location ? `
-                                    <div class="mt-2.5 pt-2 border-t border-slate-100 text-xs">
-                                        <div class="text-[10px] font-sans font-bold uppercase tracking-wider text-slate-400 mb-0.5">Adress & Karta</div>
-                                        <a href="${getGoogleMapsUrl(item.location)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-sans font-medium text-indigo-600 hover:text-indigo-700 hover:underline max-w-full" title="Öppna i Google Maps">
-                                            <i class="fa-solid fa-map-location-dot text-indigo-600 shrink-0"></i>
+                                    <div class="mt-3 pt-2.5 border-t border-slate-100 text-sm">
+                                        <div class="text-xs font-sans font-bold uppercase tracking-wider text-slate-400 mb-0.5">Adress & Karta</div>
+                                        <a href="${getGoogleMapsUrl(item.location)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-sans font-medium text-indigo-600 hover:text-indigo-700 hover:underline max-w-full" title="Öppna i Google Maps">
+                                            <i class="fa-solid fa-map-location-dot text-indigo-600 text-base shrink-0"></i>
                                             <span class="truncate">${/^https?:\/\//i.test(item.location) ? 'Öppna i Google Maps' : escapeHtml(item.location)}</span>
-                                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-indigo-500 shrink-0"></i>
+                                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-indigo-500 shrink-0"></i>
                                         </a>
                                     </div>
                                 ` : ''}
@@ -3704,19 +3709,19 @@
 
             // Aktiviteter (Eventpass / Kupong-design)
             const activityCenter = `
-                <div class="flex items-center justify-end gap-1 text-rose-400/70 shrink-0" aria-hidden="true" title="Event Pass">
-                    <span class="hidden sm:inline text-[9px] font-mono tracking-widest uppercase">Event Pass</span>
-                    <i class="fa-solid ${meta.icon} text-xs"></i>
+                <div class="flex items-center justify-end gap-1.5 text-rose-500/75 shrink-0" aria-hidden="true" title="Event Pass">
+                    <span class="hidden sm:inline text-xs font-mono tracking-widest uppercase">Event Pass</span>
+                    <i class="fa-solid ${meta.icon} text-base"></i>
                 </div>
             `;
             const activityStubHtml = renderCardStubFooter(item, 'Aktivitet', 'hover:text-rose-700', activityCenter);
 
             return `
                 <div id="itinerary-item-${item.id}" class="${pastCardClass} bg-white rounded-2xl shadow-sm border ${hasConflict ? 'border-amber-400 ring-1 ring-amber-400/50' : 'border-rose-200/90'} hover:shadow-md transition relative overflow-hidden group">
-                    <div class="bg-gradient-to-r from-rose-600 via-rose-700 to-rose-800 text-white px-4 py-1.5 flex items-center justify-between gap-2">
+                    <div class="bg-gradient-to-r from-rose-600 via-rose-700 to-rose-800 text-white px-4 py-2.5 flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2 min-w-0">
-                            <i class="fa-solid ${meta.icon} text-rose-200 text-xs shrink-0"></i>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-rose-100 shrink-0">${meta.label}</span>
+                            <i class="fa-solid ${meta.icon} text-rose-200 text-base shrink-0"></i>
+                            <span class="text-xs font-bold uppercase tracking-widest text-rose-100 shrink-0">${meta.label}</span>
                             <span class="text-rose-300/70">•</span>
                             <span class="text-xs sm:text-sm font-bold truncate">Uppladdning & Nöje</span>
                         </div>
@@ -3724,7 +3729,7 @@
                             ${conflictBadgeHtml}
                             ${pastBadgeHtml}
                             ${item.ref ? `
-                                <span class="text-[10px] font-mono font-semibold bg-black/20 px-2 py-0.5 rounded shrink-0">
+                                <span class="text-xs font-mono font-semibold bg-black/20 px-2.5 py-0.5 rounded shrink-0">
                                     Ref: ${escapeHtml(item.ref)}
                                 </span>
                             ` : ''}
@@ -3732,28 +3737,28 @@
                     </div>
 
                     <div class="flex flex-col sm:flex-row">
-                        <div class="flex-1 px-4 py-3 sm:px-4 sm:py-3.5 bg-gradient-to-br from-rose-50/40 via-white to-white min-w-0">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div class="flex-1 px-4 py-3.5 sm:px-5 sm:py-4 bg-gradient-to-br from-rose-50/40 via-white to-white min-w-0">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                                 <div class="min-w-0">
-                                    <div class="text-[10px] font-bold uppercase tracking-widest text-rose-600 leading-none mb-0.5">${meta.label}</div>
-                                    <h3 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight leading-snug">
+                                    <div class="text-xs font-bold uppercase tracking-widest text-rose-600 leading-none mb-1">${meta.label}</div>
+                                    <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight leading-snug">
                                         ${escapeHtml(item.title)}
                                     </h3>
                                 </div>
-                                <div class="inline-flex items-center gap-1.5 bg-rose-50 border border-rose-200/80 px-2.5 py-1 rounded-xl shrink-0 self-start sm:self-auto">
-                                    <i class="fa-regular fa-clock text-rose-600 text-xs"></i>
-                                    <span class="text-[10px] font-semibold uppercase tracking-wider text-rose-700">Tid</span>
-                                    <span class="text-xs sm:text-sm font-extrabold font-mono text-rose-950">${escapeHtml(item.time)}</span>
+                                <div class="inline-flex items-center gap-2 bg-rose-50 border border-rose-200/80 px-3 py-1.5 rounded-xl shrink-0 self-start sm:self-auto">
+                                    <i class="fa-regular fa-clock text-rose-600 text-base"></i>
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-rose-700">Tid</span>
+                                    <span class="text-base font-extrabold font-mono text-rose-950">${escapeHtml(item.time)}</span>
                                 </div>
                             </div>
 
                             ${item.location ? `
-                                <div class="mt-2.5 pt-2 border-t border-rose-100/80 text-xs">
-                                    <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-0.5">Plats & Karta</div>
+                                <div class="mt-3 pt-2.5 border-t border-rose-100/80 text-sm">
+                                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-0.5">Plats & Karta</div>
                                     <a href="${getGoogleMapsUrl(item.location)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-rose-700 hover:text-rose-800 hover:underline max-w-full" title="Öppna i Google Maps">
-                                        <i class="fa-solid fa-map-location-dot shrink-0"></i>
+                                        <i class="fa-solid fa-map-location-dot text-base shrink-0"></i>
                                         <span class="truncate">${/^https?:\/\//i.test(item.location) ? 'Öppna i Google Maps' : escapeHtml(item.location)}</span>
-                                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-70 shrink-0"></i>
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-70 shrink-0"></i>
                                     </a>
                                 </div>
                             ` : ''}
@@ -3880,24 +3885,24 @@
 
                 return `
                     <div class="relative">
-                        <button type="button" onclick="toggleDayCollapse('${escapeHtml(date)}')" aria-expanded="${!isCollapsed}" class="w-full flex items-center justify-between gap-3 ${dayPast ? 'past-day-header' : ''} ${isCollapsed ? 'mb-1 bg-white hover:bg-slate-50 border border-slate-200/90 px-3.5 py-2 rounded-2xl shadow-2xs' : 'mb-2.5 py-0.5'} text-left transition group cursor-pointer">
+                        <button type="button" onclick="toggleDayCollapse('${escapeHtml(date)}')" aria-expanded="${!isCollapsed}" class="w-full flex items-center justify-between gap-3 ${dayPast ? 'past-day-header' : ''} ${isCollapsed ? 'mb-1.5 bg-white hover:bg-slate-50 border border-slate-200/90 px-4 py-2.5 rounded-2xl shadow-2xs' : 'mb-3 py-1'} text-left transition group cursor-pointer">
                             <div class="flex items-center gap-2.5 min-w-0">
-                                <span class="${dayPast ? 'bg-slate-400' : 'bg-slate-800'} text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider shrink-0">Dag ${dayNumber}</span>
-                                <h2 class="text-sm sm:text-base font-bold ${dayPast ? 'text-slate-500' : 'text-slate-800'} truncate">${escapeHtml(formatSwedishDate(date))}</h2>
-                                ${dayPast ? `<span class="text-[10px] font-semibold uppercase tracking-wider text-slate-500 bg-slate-200/80 px-2 py-0.5 rounded-full shrink-0">Passerad</span>` : ''}
+                                <span class="${dayPast ? 'bg-slate-400' : 'bg-slate-800'} text-white text-xs sm:text-sm font-bold px-3 py-0.5 rounded-full uppercase tracking-wider shrink-0">Dag ${dayNumber}</span>
+                                <h2 class="text-base sm:text-lg font-bold ${dayPast ? 'text-slate-500' : 'text-slate-800'} truncate">${escapeHtml(formatSwedishDate(date))}</h2>
+                                ${dayPast ? `<span class="text-xs font-semibold uppercase tracking-wider text-slate-500 bg-slate-200/80 px-2.5 py-0.5 rounded-full shrink-0">Passerad</span>` : ''}
                             </div>
                             <div class="flex items-center gap-2 shrink-0">
-                                <span class="text-[11px] font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">${countText}</span>
-                                <span class="w-6 h-6 rounded-full bg-white border border-slate-200/90 group-hover:border-slate-300 flex items-center justify-center text-slate-500 group-hover:text-slate-800 transition">
-                                    <i class="fa-solid fa-chevron-down text-[11px] transition-transform duration-200 ${isCollapsed ? '-rotate-90' : 'rotate-0'}"></i>
+                                <span class="text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full">${countText}</span>
+                                <span class="w-8 h-8 sm:w-7 sm:h-7 rounded-full bg-white border border-slate-200/90 group-hover:border-slate-300 flex items-center justify-center text-slate-500 group-hover:text-slate-800 transition">
+                                    <i class="fa-solid fa-chevron-down text-xs sm:text-sm transition-transform duration-200 ${isCollapsed ? '-rotate-90' : 'rotate-0'}"></i>
                                 </span>
                             </div>
                         </button>
-                        <div class="${isCollapsed ? 'hidden' : 'space-y-2.5 pl-3 sm:pl-3.5 border-l-2 border-slate-200 ml-2.5'}">
+                        <div class="${isCollapsed ? 'hidden' : 'space-y-3 pl-3 sm:pl-4 border-l-2 border-slate-200 ml-3'}">
                             ${dayItems.map(item => renderItineraryCard(item, conflictByItemId.get(item.id) || null)).join('')}
-                            <div class="pt-0.5 flex justify-center sm:justify-start">
-                                <button type="button" onclick="openItemModal(null, null, '${escapeHtml(date)}')" class="inline-flex items-center gap-1.5 bg-pitch-600 hover:bg-pitch-700 text-white font-semibold text-xs px-3.5 py-1.5 rounded-xl shadow-xs transition active:scale-[0.98]">
-                                    <i class="fa-solid fa-plus text-[11px]"></i>
+                            <div class="pt-1 flex justify-center sm:justify-start">
+                                <button type="button" onclick="openItemModal(null, null, '${escapeHtml(date)}')" class="inline-flex items-center gap-2 bg-pitch-600 hover:bg-pitch-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-xs transition active:scale-[0.98]">
+                                    <i class="fa-solid fa-plus text-xs sm:text-sm"></i>
                                     <span>Lägg till händelse</span>
                                 </button>
                             </div>
@@ -4126,9 +4131,9 @@
             if (pinned.type === 'match') {
                 const seatDisplay = formatMatchSeatDisplay(pinned);
                 detailHtml = `
-                    <div class="font-extrabold text-sm sm:text-base text-slate-900">${escapeHtml(pinned.homeTeam)} – ${escapeHtml(pinned.awayTeam)}</div>
-                    ${pinned.stadium ? `<div class="text-xs text-slate-600 mt-1 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-pitch-600"></i><span>${escapeHtml(pinned.stadium)}</span></div>` : ''}
-                    ${seatDisplay ? `<div class="mt-2 inline-block text-xs font-semibold bg-pitch-100 text-pitch-800 px-2.5 py-1 rounded-lg"><i class="fa-solid fa-chair mr-1"></i>${escapeHtml(seatDisplay)}</div>` : ''}
+                    <div class="font-extrabold text-base sm:text-lg text-slate-900">${escapeHtml(pinned.homeTeam)} – ${escapeHtml(pinned.awayTeam)}</div>
+                    ${pinned.stadium ? `<div class="text-xs sm:text-sm text-slate-600 mt-1 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-pitch-600"></i><span>${escapeHtml(pinned.stadium)}</span></div>` : ''}
+                    ${seatDisplay ? `<div class="mt-2 inline-block text-xs sm:text-sm font-semibold bg-pitch-100 text-pitch-800 px-3 py-1 rounded-lg"><i class="fa-solid fa-chair mr-1"></i>${escapeHtml(seatDisplay)}</div>` : ''}
                 `;
             } else if (pinned.type === 'flight') {
                 const dep = parseAirportDisplay(pinned.flightFrom, 'AVG');
@@ -4137,43 +4142,43 @@
                 const statusMeta = getFlightStatusBadgeMeta(pinned.flightStatus);
                 const showFlightDetails = pinned.showFlightDetails !== false;
                 detailHtml = `
-                    <div class="flex items-center justify-between gap-2 font-mono font-extrabold text-base text-slate-900">
+                    <div class="flex items-center justify-between gap-2 font-mono font-extrabold text-lg text-slate-900">
                         <span>${escapeHtml(dep.code)}</span>
-                        <span class="text-xs text-sky-600 flex items-center gap-1"><i class="fa-solid fa-plane"></i>${fnInfo ? escapeHtml(fnInfo.display) : ''}</span>
+                        <span class="text-xs sm:text-sm text-sky-600 flex items-center gap-1"><i class="fa-solid fa-plane"></i>${fnInfo ? escapeHtml(fnInfo.display) : ''}</span>
                         <span>${escapeHtml(arr.code)}</span>
                     </div>
-                    <div class="text-xs text-slate-600 mt-0.5">${escapeHtml(pinned.airline || pinned.title || 'Flyg')}</div>
+                    <div class="text-xs sm:text-sm text-slate-600 mt-0.5">${escapeHtml(pinned.airline || pinned.title || 'Flyg')}</div>
                     ${showFlightDetails && (pinned.terminal || pinned.gate || pinned.seat || statusMeta) ? `
-                        <div class="mt-2 flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
-                            ${pinned.terminal ? `<span class="px-2 py-0.5 rounded bg-sky-950 text-white font-bold">Term ${escapeHtml(pinned.terminal.toUpperCase())}</span>` : ''}
-                            ${pinned.gate ? `<span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 font-extrabold">Gate ${escapeHtml(pinned.gate.toUpperCase())}</span>` : ''}
-                            ${pinned.seat ? `<span class="px-2 py-0.5 rounded bg-emerald-950 text-emerald-200 font-bold">Plats ${escapeHtml(pinned.seat.toUpperCase())}</span>` : ''}
-                            ${statusMeta ? `<span class="px-2 py-0.5 rounded ${statusMeta.signClass} font-bold">${escapeHtml(statusMeta.label)}</span>` : ''}
+                        <div class="mt-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar font-mono text-[10px] leading-none">
+                            ${pinned.terminal ? `<span class="inline-flex items-stretch rounded-md overflow-hidden border border-sky-800 shrink-0"><span class="bg-sky-800 text-sky-200 px-1.5 py-1 font-semibold uppercase">Term</span><span class="bg-sky-950 text-white px-1.5 py-1 font-bold uppercase">${escapeHtml(pinned.terminal.toUpperCase())}</span></span>` : ''}
+                            ${pinned.gate ? `<span class="inline-flex items-stretch rounded-md overflow-hidden border border-amber-400 shrink-0"><span class="bg-amber-400 text-slate-950 px-1.5 py-1 font-semibold uppercase">Gate</span><span class="bg-amber-300 text-slate-950 px-1.5 py-1 font-bold uppercase">${escapeHtml(pinned.gate.toUpperCase())}</span></span>` : ''}
+                            ${pinned.seat ? `<span class="inline-flex items-stretch rounded-md overflow-hidden border border-emerald-700 shrink-0"><span class="bg-emerald-800 text-emerald-200 px-1.5 py-1 font-semibold uppercase">Plats</span><span class="bg-emerald-950 text-white px-1.5 py-1 font-bold uppercase">${escapeHtml(pinned.seat.toUpperCase())}</span></span>` : ''}
+                            ${statusMeta ? `<span class="inline-flex items-stretch rounded-md overflow-hidden border ${statusMeta.borderClass} shrink-0"><span class="${statusMeta.leftClass} px-1.5 py-1 inline-flex items-center"><i class="fa-solid ${statusMeta.icon} text-[9px]"></i></span><span class="${statusMeta.rightClass} px-1.5 py-1 font-bold uppercase">${escapeHtml(statusMeta.label)}</span></span>` : ''}
                         </div>
                     ` : ''}
                     ${fnInfo ? `
-                        <div class="mt-2.5 flex items-center gap-1.5">
-                            <a href="${fnInfo.flightAwareUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-medium bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 px-2 py-0.5 rounded-lg inline-flex items-center gap-1">
-                                <span>FlightAware</span><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                        <div class="mt-2.5 flex items-center gap-2">
+                            <a href="${fnInfo.flightAwareUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 px-2.5 py-1 rounded-lg inline-flex items-center gap-1">
+                                <span>FlightAware</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                             </a>
-                            <a href="${fnInfo.flightRadarUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-medium bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 px-2 py-0.5 rounded-lg inline-flex items-center gap-1">
-                                <span>FR24</span><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                            <a href="${fnInfo.flightRadarUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-lg inline-flex items-center gap-1">
+                                <span>FR24</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                             </a>
                         </div>
                     ` : ''}
                 `;
             } else {
                 detailHtml = `
-                    <div class="font-extrabold text-sm sm:text-base text-slate-900">${escapeHtml(pinned.title || meta.label)}</div>
-                    ${pinned.location ? `<div class="text-xs text-slate-600 mt-1 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-pitch-600"></i><span class="truncate">${escapeHtml(pinned.location)}</span></div>` : ''}
+                    <div class="font-extrabold text-base sm:text-lg text-slate-900">${escapeHtml(pinned.title || meta.label)}</div>
+                    ${pinned.location ? `<div class="text-xs sm:text-sm text-slate-600 mt-1 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-pitch-600"></i><span class="truncate">${escapeHtml(pinned.location)}</span></div>` : ''}
                 `;
             }
 
             content.innerHTML = `
                 ${detailHtml}
-                <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 flex items-center justify-between text-xs text-slate-500">
-                    <span><i class="fa-regular fa-calendar mr-1"></i>${escapeHtml(formatSwedishDate(pinned.date))}${pinned.time ? ' • ' + escapeHtml(pinned.time) : ''}</span>
-                    <button type="button" onclick="togglePinItem('${pinned.id}')" class="text-slate-400 hover:text-rose-600 text-[11px] font-medium transition">Lossa</button>
+                <div class="mt-3 pt-2.5 border-t border-dashed border-slate-200 flex items-center justify-between text-xs sm:text-sm text-slate-600">
+                    <span><i class="fa-regular fa-calendar mr-1.5"></i>${escapeHtml(formatSwedishDate(pinned.date))}${pinned.time ? ' • ' + escapeHtml(pinned.time) : ''}</span>
+                    <button type="button" onclick="togglePinItem('${pinned.id}')" class="text-slate-500 hover:text-rose-600 text-xs font-semibold transition">Lossa</button>
                 </div>
             `;
         }
@@ -4209,11 +4214,11 @@
             }
 
             container.innerHTML = `
-                <div class="space-y-2 font-mono text-xs">
+                <div class="space-y-2.5 font-mono text-sm">
                     ${rows.map(r => `
                         <div class="flex items-center justify-between text-slate-600">
                             <span class="flex items-center gap-2">
-                                <i class="fa-solid ${r.meta.icon} ${r.meta.text} w-3.5 text-center"></i>
+                                <i class="fa-solid ${r.meta.icon} ${r.meta.text} w-4 text-center text-base"></i>
                                 <span>${escapeHtml(r.meta.label)}</span>
                             </span>
                             <span class="font-semibold text-slate-800">${formatCurrency(r.sum)}</span>
@@ -4221,11 +4226,11 @@
                     `).join('')}
                 </div>
                 <div class="my-3 border-t-2 border-dashed border-slate-200"></div>
-                <div class="flex items-center justify-between font-mono font-extrabold text-sm text-slate-900">
+                <div class="flex items-center justify-between font-mono font-extrabold text-base sm:text-lg text-slate-900">
                     <span>TOTALT</span>
                     <span>${formatCurrency(total)}</span>
                 </div>
-                <div class="mt-2.5 pt-2.5 border-t border-dashed border-slate-200 space-y-1 font-mono text-[11px]">
+                <div class="mt-2.5 pt-2.5 border-t border-dashed border-slate-200 space-y-1.5 font-mono text-xs sm:text-sm">
                     <div class="flex items-center justify-between text-pitch-700">
                         <span>Betalt</span>
                         <span class="font-bold">${formatCurrency(paidTotal)}</span>
@@ -4297,13 +4302,13 @@
             }
 
             listEl.innerHTML = appState.checklist.map(item => `
-                <li class="py-2 flex items-center justify-between gap-2 group">
-                    <label class="flex items-center gap-2.5 cursor-pointer min-w-0 flex-1">
+                <li class="py-2.5 flex items-center justify-between gap-2.5 group">
+                    <label class="flex items-center gap-3 cursor-pointer min-w-0 flex-1">
                         <input type="checkbox" ${item.done ? 'checked' : ''} onchange="toggleChecklistItem('${item.id}')" class="w-4 h-4 rounded text-teal-600 focus:ring-teal-500 border-slate-300 shrink-0">
-                        <span class="text-xs sm:text-sm truncate ${item.done ? 'line-through text-slate-400' : 'text-slate-700'}">${escapeHtml(item.text)}</span>
+                        <span class="text-sm truncate ${item.done ? 'line-through text-slate-400' : 'text-slate-700'}">${escapeHtml(item.text)}</span>
                     </label>
-                    <button type="button" onclick="deleteChecklistItem('${item.id}')" class="text-slate-300 hover:text-rose-500 transition px-1 shrink-0" title="Ta bort punkt">
-                        <i class="fa-solid fa-xmark text-xs"></i>
+                    <button type="button" onclick="deleteChecklistItem('${item.id}')" class="w-8 h-8 sm:w-7 sm:h-7 flex items-center justify-center rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 transition shrink-0" title="Ta bort punkt">
+                        <i class="fa-solid fa-xmark text-base sm:text-sm"></i>
                     </button>
                 </li>
             `).join('');
