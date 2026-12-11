@@ -3167,6 +3167,36 @@
             `;
         }
 
+        function renderPaymentMethodIndicator(paymentMethod) {
+            const method = (paymentMethod || '').trim();
+            if (!method) {
+                return `
+                    <span class="inline-flex items-center gap-1 text-emerald-700/80 shrink-0" title="Betald">
+                        <i class="fa-solid fa-circle-check text-sm"></i>
+                    </span>
+                `;
+            }
+
+            const iconMap = {
+                'Kreditkort': { icon: 'fa-regular fa-credit-card', label: 'Kreditkort' },
+                'Betalkort / Bankkort': { icon: 'fa-solid fa-credit-card', label: 'Bankkort' },
+                'Swish': { icon: 'fa-solid fa-mobile-screen-button', label: 'Swish' },
+                'Direktbetalning': { icon: 'fa-solid fa-building-columns', label: 'Direktbetalning' },
+                'Faktura / Klarna': { icon: 'fa-solid fa-file-invoice-dollar', label: 'Faktura / Klarna' },
+                'Kontanter': { icon: 'fa-solid fa-money-bill-wave', label: 'Kontanter' },
+                'Apple Pay / Google Pay': { icon: 'fa-brands fa-apple-pay', label: 'Apple / Google Pay' },
+                'Annat': { icon: 'fa-solid fa-wallet', label: 'Annat' }
+            };
+
+            const meta = iconMap[method] || { icon: 'fa-solid fa-wallet', label: method };
+            return `
+                <span class="inline-flex items-center gap-1 text-slate-600 bg-white/90 border border-slate-200/80 px-2 py-0.5 rounded-full shrink-0" title="Betalsätt: ${escapeHtml(method)}">
+                    <i class="${meta.icon} text-xs sm:text-sm text-slate-600"></i>
+                    <span class="hidden sm:inline text-[11px] font-sans font-medium truncate max-w-[100px]">${escapeHtml(meta.label)}</span>
+                </span>
+            `;
+        }
+
         // Rendera biljettdelen (stub) till höger/nedtill på händelsekortet med kostnad, betalstatus och åtgärder
         function renderCardStubFooter(item, stubLabel, actionHoverClass, centerGraphicHtml) {
             const isPaid = item.paid !== false;
@@ -3178,6 +3208,12 @@
                 ? 'text-slate-800 bg-slate-200/90'
                 : `text-slate-500 ${actionHoverClass} hover:bg-slate-200/70`;
 
+            const paymentStatusCluster = isPaid
+                ? `<div class="inline-flex flex-wrap items-center sm:justify-end gap-1.5">${paymentBadge}${renderPaymentMethodIndicator(item.paymentMethod)}</div>`
+                : `<div class="inline-flex flex-wrap items-center sm:justify-end gap-1.5">${paymentBadge}</div>`;
+
+            const bottomGraphicHtml = !isPaid ? (centerGraphicHtml || '') : '';
+
             return `
                 <div class="sm:w-48 shrink-0 px-4 py-3 sm:py-3.5 bg-slate-50/90 border-t-2 sm:border-t-0 sm:border-l-2 border-dashed border-slate-200 flex sm:flex-col items-center sm:items-stretch justify-between gap-2.5">
                     <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 min-w-0">
@@ -3188,13 +3224,10 @@
                                 <i class="fa-solid fa-pen text-xs text-slate-400"></i>
                             </button>
                         </div>
-                        <div class="flex flex-col sm:items-end gap-0.5">
-                            ${paymentBadge}
-                            ${item.paymentMethod && isPaid ? `<span class="hidden sm:inline text-xs font-sans text-slate-500 truncate max-w-full">${escapeHtml(item.paymentMethod)}</span>` : ''}
-                        </div>
+                        ${paymentStatusCluster}
                     </div>
 
-                    ${centerGraphicHtml || ''}
+                    ${bottomGraphicHtml}
 
                     <div class="flex items-center justify-end gap-1.5 pt-0.5">
                         <button type="button" onclick="event.stopPropagation(); togglePinItem('${item.id}')" class="w-9 h-9 sm:w-8 sm:h-8 rounded-xl flex items-center justify-center transition cursor-pointer ${pinActiveClass}" title="${item.pinned ? 'Lossa från Fäst aktivitet' : 'Fäst i Fäst aktivitet'}">
